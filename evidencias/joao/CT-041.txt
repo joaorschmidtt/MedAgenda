@@ -1,0 +1,12 @@
+CT-041 · Retorno 31 dias após a consulta realizada é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Recusado com 422 ("Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias").
+
+Observações:
+- Paciente: Fernanda Rocha Alves. Consulta REALIZADA com Dr. Ricardo Alves em 10/12/2026 12:00. Retorno tentado em 12/01/2027 12:00, 33 dias depois (primeiro dia de atendimento do médico a partir do 31º dia). Consultas do paciente com esse médico nos 30 dias anteriores ao retorno: nenhuma.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeec2","medicoId":"6b1fdbdd50eeb2b05aafeeb2","inicio":"2027-01-12T15:00:00.000Z","tipo":"RETORNO","motivo":"teste"} → 422 {"erro":"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias"} (79 ms)

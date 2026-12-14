@@ -1,0 +1,12 @@
+CT-042 · Retorno com médico diferente do da consulta realizada é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Recusado com 422 ("Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias").
+
+Observações:
+- Paciente: Patrícia Gomes. Consulta realizada com Dra. Helena Costa em 14/12/2026 08:00; retorno tentado com Dr. Ricardo Alves em 29/12/2026 10:00 (dentro dos 30 dias). O paciente não tem nenhuma consulta com Dr. Ricardo Alves nos 30 dias anteriores.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeece","medicoId":"6b1fdbdd50eeb2b05aafeeb2","inicio":"2026-12-29T13:00:00.000Z","tipo":"RETORNO","motivo":"teste"} → 422 {"erro":"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias"} (80 ms)

@@ -1,0 +1,11 @@
+CT-023 · Busca de paciente por nome e por CPF
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Nome: ok; CPF: 0 resultado(s); vazio: ok.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. GET /pacientes?busca=Roberto → 200 [{"_id":"6b1fdbdd50eeb2b05aafeecc","nome":"Roberto Farias","cpf":"123.462.285-83","dataNascimento":"1955-09-12T15:00:00.000Z","sexo":"M","telefone":"(83) 99901-1006","email":"","convenio":"Particular","carteirinha":"","alergias":"","observacoes":"Hipertenso, usa losartana","createdAt":"2026-12-14T12… (9 ms)
+2. GET /pacientes?busca=12345670088 → 200 [] (7 ms)
+3. GET /pacientes?busca=zzzz → 200 [] (8 ms)

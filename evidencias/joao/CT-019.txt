@@ -1,0 +1,9 @@
+CT-019 · Nome com 120 caracteres é aceito
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Ficha criada com 201; nome gravado com 120 caracteres no banco.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /pacientes {"nome":"Maria aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","cpf":"111.444.777-35","dataNascimento":"1980-01-01","telefone":"(83)… → 201 {"nome":"Maria aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","cpf":"111.444.777-35","dataNascimento":"1980-01-01T00:00:00.000Z","sexo":"OUTRO","telefone":"(83) 99999-0003","email":"","convenio":"Particular","carteirinha":"","alerg… (5 ms)

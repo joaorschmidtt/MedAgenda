@@ -1,0 +1,9 @@
+CT-061 · Atestado com −1 dia é recusado
+Executado em: 14/12/2026 09:07 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Prontuário com atestadoDias = -1 aceito com 200; no banco ficou gravado atestadoDias = -1. Esperado: 400 (RN13: inteiro de 0 a 15).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. PUT /consultas/6b1fdbe71f7c3ede8a728c85/prontuario {"queixa":"tosse","diagnostico":"Resfriado comum","conduta":"repouso","atestadoDias":-1} → 200 {"_id":"6b1fdbe71f7c3ede8a728c85","paciente":{"_id":"6b1fdbdd50eeb2b05aafeecc","nome":"Roberto Farias","cpf":"123.462.285-83","dataNascimento":"1955-09-12T15:00:00.000Z","telefone":"(83) 99901-1006","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (18 ms)

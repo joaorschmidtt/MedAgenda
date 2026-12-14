@@ -1,0 +1,12 @@
+CT-044 · Retorno de paciente sem nenhuma consulta realizada é recusado
+Executado em: 14/12/2026 09:07 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Recusado com 422 ("Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias").
+
+Observações:
+- Paciente: ficha "Ana" criada no CT-018, com 0 consultas no banco (José tem histórico no seed, por isso não foi usado).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd1f7c3ede8a728b5c","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-15T19:30:00.000Z","tipo":"RETORNO","motivo":"teste"} → 422 {"erro":"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias"} (84 ms)

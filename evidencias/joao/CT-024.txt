@@ -1,0 +1,12 @@
+CT-024 · Duração de consulta fora do conjunto 15/20/30/40/60 é recusada
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Edição recusada com 400 ("duracaoConsulta: 15, 20, 30, 40 ou 60 minutos"); duração do Dr. Ricardo continua 40 minutos.
+
+Observações:
+- A tela de edição oferece só 15, 20, 30, 40 e 60 minutos (lista de seleção); o valor 25 foi enviado direto pela API.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. PUT /usuarios/6b1fdbdd50eeb2b05aafeeb2 {"duracaoConsulta":25} → 400 {"erro":"Dados inválidos","detalhes":["duracaoConsulta: 15, 20, 30, 40 ou 60 minutos"]} (5 ms)

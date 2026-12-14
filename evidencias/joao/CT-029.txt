@@ -1,0 +1,9 @@
+CT-029 · Encaixe que termina exatamente no fim do bloco é aceito
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Consulta criada com 201 em 15/12/2026, das 11:30 às 12:00, status AGENDADA.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeed0","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-15T14:30:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbde1f7c3ede8a728b7b","paciente":{"_id":"6b1fdbdd50eeb2b05aafeed0","nome":"Thiago Barbosa","cpf":"123.464.519-08","dataNascimento":"2001-12-18T14:00:00.000Z","telefone":"(83) 99901-1008","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (87 ms)

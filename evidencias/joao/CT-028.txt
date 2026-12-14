@@ -1,0 +1,9 @@
+CT-028 · Agendamento em dia em que o médico não atende é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Recusado com 422 e mensagem "Horário fora da agenda do médico" (segunda 21/12/2026, 09:00, Dr. Ricardo atende ter e qui).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeecc","medicoId":"6b1fdbdd50eeb2b05aafeeb2","inicio":"2026-12-21T12:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 422 {"erro":"Horário fora da agenda do médico"} (6 ms)

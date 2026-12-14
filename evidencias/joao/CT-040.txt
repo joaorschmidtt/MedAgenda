@@ -1,0 +1,12 @@
+CT-040 · Retorno com consulta realizada com o mesmo médico há 30 dias ou menos é gratuito
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Retorno criado com 201 em 25/12/2026 10:00, tipo RETORNO, valor R$ 0,00.
+
+Observações:
+- Paciente: Fernanda Rocha Alves. Consulta REALIZADA com Dra. Helena Costa em 26/11/2026 10:00. Retorno marcado para 25/12/2026 10:00, 29 dias depois (dia de atendimento do médico mais perto do 30º dia, sem passar dele).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeec2","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-25T13:00:00.000Z","tipo":"RETORNO","motivo":"teste"} → 201 {"_id":"6b1fdbe11f7c3ede8a728c58","paciente":{"_id":"6b1fdbdd50eeb2b05aafeec2","nome":"Fernanda Rocha Alves","cpf":"123.458.934-60","dataNascimento":"1985-07-21T15:00:00.000Z","telefone":"(83) 99901-1003","convenio":"Plano Saúde Vida","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":… (99 ms)

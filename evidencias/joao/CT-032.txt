@@ -1,0 +1,12 @@
+CT-032 · Horário cancelado volta a ficar livre
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+José agendado às 15:00 de 21/12/2026 (201), cancelado (200); 15:00 voltou à lista de horários livres; Miguel agendado no mesmo horário (201).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeed4","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-21T18:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbde1f7c3ede8a728bb7","paciente":{"_id":"6b1fdbdd50eeb2b05aafeed4","nome":"José Antônio Pereira","cpf":"123.466.753-34","dataNascimento":"1948-06-25T15:00:00.000Z","telefone":"(83) 99901-1010","convenio":"Bem Estar Saúde","alergias":"Ácido acetilsalicílico"},"medico":{"_id":"6b1fdbdd50ee… (91 ms)
+2. PATCH /consultas/6b1fdbde1f7c3ede8a728bb7/cancelar {"motivo":"teste"} → 200 {"_id":"6b1fdbde1f7c3ede8a728bb7","paciente":{"_id":"6b1fdbdd50eeb2b05aafeed4","nome":"José Antônio Pereira","cpf":"123.466.753-34","dataNascimento":"1948-06-25T15:00:00.000Z","telefone":"(83) 99901-1010","convenio":"Bem Estar Saúde","alergias":"Ácido acetilsalicílico"},"medico":{"_id":"6b1fdbdd50ee… (32 ms)
+3. GET /medicos/6b1fdbdd50eeb2b05aafeeb0/horarios?data=2026-12-21 → 200 {"data":"2026-12-21","duracao":30,"horarios":["2026-12-21T11:00:00.000Z","2026-12-21T12:00:00.000Z","2026-12-21T12:30:00.000Z","2026-12-21T13:00:00.000Z","2026-12-21T13:30:00.000Z","2026-12-21T14:00:00.000Z","2026-12-21T14:30:00.000Z","2026-12-21T17:00:00.000Z","2026-12-21T17:30:00.000Z","2026-12-21… (37 ms)
+4. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeeca","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-21T18:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbde1f7c3ede8a728bd2","paciente":{"_id":"6b1fdbdd50eeb2b05aafeeca","nome":"Miguel Duarte Neves","cpf":"123.461.168-66","dataNascimento":"2019-05-09T15:00:00.000Z","telefone":"(83) 99901-1005","convenio":"Plano Saúde Vida","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"… (68 ms)

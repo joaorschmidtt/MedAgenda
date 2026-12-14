@@ -1,0 +1,10 @@
+CT-021 · Data de nascimento posterior a hoje é recusada
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Nascimento em 15/12/2026 (amanhã): API respondeu 201 e a ficha foi criada com data futura. Nascimento hoje: 201. Esperado: 400 para amanhã e 201 para hoje.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /pacientes {"nome":"Nascimento Futuro","cpf":"700.007.919-38","dataNascimento":"2026-12-15","telefone":"(83) 99999-0005"} → 201 {"nome":"Nascimento Futuro","cpf":"700.007.919-38","dataNascimento":"2026-12-15T00:00:00.000Z","sexo":"OUTRO","telefone":"(83) 99999-0005","email":"","convenio":"Particular","carteirinha":"","alergias":"","observacoes":"","_id":"6b1fdbdd1f7c3ede8a728b60","createdAt":"2026-12-14T12:06:53.914Z","updat… (4 ms)
+2. POST /pacientes {"nome":"Nascimento Hoje","cpf":"700.015.838-75","dataNascimento":"2026-12-14","telefone":"(83) 99999-0006"} → 201 {"nome":"Nascimento Hoje","cpf":"700.015.838-75","dataNascimento":"2026-12-14T00:00:00.000Z","sexo":"OUTRO","telefone":"(83) 99999-0006","email":"","convenio":"Particular","carteirinha":"","alergias":"","observacoes":"","_id":"6b1fdbdd1f7c3ede8a728b62","createdAt":"2026-12-14T12:06:53.919Z","updated… (4 ms)

@@ -1,0 +1,12 @@
+CT-039 · Primeira consulta cobra o valor do médico
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Consulta criada com 201 (Dr. Ricardo, 15/12/2026 10:00), tipo Primeira consulta, valor R$ 350,00.
+
+Observações:
+- No seed, Miguel é do convênio "Plano Saúde Vida"; para o caso de paciente Particular foi usado Thiago Barbosa (Particular).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeed0","medicoId":"6b1fdbdd50eeb2b05aafeeb2","inicio":"2026-12-15T13:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbdf1f7c3ede8a728c43","paciente":{"_id":"6b1fdbdd50eeb2b05aafeed0","nome":"Thiago Barbosa","cpf":"123.464.519-08","dataNascimento":"2001-12-18T14:00:00.000Z","telefone":"(83) 99901-1008","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb2","nome":"Dr. Ricardo… (95 ms)

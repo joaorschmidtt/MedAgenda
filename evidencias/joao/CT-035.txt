@@ -1,0 +1,12 @@
+CT-035 · Paciente agenda pelo portal com 2h00 de antecedência
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Consulta criada com 201 com 2h23 de antecedência.
+
+Observações:
+- Horário escolhido: 14/12/2026 11:30, antecedência de 2h23 (o mais perto possível de 2h00).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-14T14:30:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbdf1f7c3ede8a728c01","paciente":{"_id":"6b1fdbdd50eeb2b05aafeebe","nome":"Carlos Eduardo Lima","cpf":"123.457.817-42","dataNascimento":"1978-11-02T15:00:00.000Z","telefone":"(83) 99901-1002","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (72 ms)

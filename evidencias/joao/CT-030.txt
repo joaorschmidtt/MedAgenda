@@ -1,0 +1,9 @@
+CT-030 · Encaixe que ultrapassa o fim do bloco em 1 minuto é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Encaixe às 11:31 de 16/12/2026 aceito com 201: a consulta foi criada das 11:31 às 12:01, 1 minuto além do bloco das 08:00–12:00. Esperado: 422.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeed0","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-16T14:31:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbde1f7c3ede8a728b8a","paciente":{"_id":"6b1fdbdd50eeb2b05aafeed0","nome":"Thiago Barbosa","cpf":"123.464.519-08","dataNascimento":"2001-12-18T14:00:00.000Z","telefone":"(83) 99901-1008","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (84 ms)

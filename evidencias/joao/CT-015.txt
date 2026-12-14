@@ -1,0 +1,9 @@
+CT-015 · CPF com dígitos verificadores errados é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+API respondeu 201; 1 ficha(s) criada(s) no banco. Esperado: 400 e nenhuma ficha.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /pacientes {"nome":"Paciente Teste","cpf":"123.456.789-00","dataNascimento":"1990-05-10","telefone":"(83) 99999-0001"} → 201 {"nome":"Paciente Teste","cpf":"123.456.789-00","dataNascimento":"1990-05-10T00:00:00.000Z","sexo":"OUTRO","telefone":"(83) 99999-0001","email":"","convenio":"Particular","carteirinha":"","alergias":"","observacoes":"","_id":"6b1fdbdd1f7c3ede8a728b58","createdAt":"2026-12-14T12:06:53.876Z","updatedA… (7 ms)
