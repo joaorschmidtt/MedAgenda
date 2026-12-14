@@ -1,0 +1,10 @@
+CT-065 · Atestado não é emitido para consulta ainda não realizada
+Executado em: 14/12/2026 09:07 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Consulta da Ana em 17/12/2026 09:20 (AGENDADA): atestado recusado com 422 ("Documento disponível após a consulta"); comprovante baixado com 200 (application/pdf, 2220 bytes).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. GET /consultas/6b1fdbdf1f7c3ede8a728c32/atestado.pdf → 422 {"erro":"Documento disponível após a consulta"} (12 ms)
+2. GET /consultas/6b1fdbdf1f7c3ede8a728c32/comprovante.pdf → 200 [PDF 2220 bytes] (18 ms)

@@ -1,0 +1,11 @@
+CT-025 · Valor da consulta igual a zero é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Valor 0,00 recusado com 400 ("valorConsulta: maior que zero"); 0,01 aceito com 200; valor restaurado para R$ 250,00.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. PUT /usuarios/6b1fdbdd50eeb2b05aafeeb4 {"valorConsulta":0} → 400 {"erro":"Dados inválidos","detalhes":["valorConsulta: maior que zero"]} (4 ms)
+2. PUT /usuarios/6b1fdbdd50eeb2b05aafeeb4 {"valorConsulta":0.01} → 200 {"_id":"6b1fdbdd50eeb2b05aafeeb4","nome":"Dra. Marina Duarte","email":"marina.duarte@medagenda.dev","perfil":"MEDICO","telefone":"(83) 98811-2003","ativo":true,"crm":"CRM/PB 30789","especialidade":"Pediatria","valorConsulta":0.01,"duracaoConsulta":20,"agenda":[{"diaSemana":1,"inicio":"13:00","fim":"… (8 ms)
+3. PUT /usuarios/6b1fdbdd50eeb2b05aafeeb4 {"valorConsulta":250} → 200 {"_id":"6b1fdbdd50eeb2b05aafeeb4","nome":"Dra. Marina Duarte","email":"marina.duarte@medagenda.dev","perfil":"MEDICO","telefone":"(83) 98811-2003","ativo":true,"crm":"CRM/PB 30789","especialidade":"Pediatria","valorConsulta":250,"duracaoConsulta":20,"agenda":[{"diaSemana":1,"inicio":"13:00","fim":"1… (6 ms)

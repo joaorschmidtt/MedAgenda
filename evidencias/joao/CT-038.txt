@@ -1,0 +1,12 @@
+CT-038 · Quarta consulta futura ativa é recusada, mesmo agendada pela recepção
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+4ª consulta aceita com 201: a Ana passou a ter 4 consultas futuras ativas (agendadas + confirmadas). Esperado: 422 (limite de 3). Observação: entre as 3 anteriores havia 1 CONFIRMADA(s), que o sistema parece não contar no limite.
+
+Observações:
+- Antes do teste, a Ana tinha 3 consultas futuras ativas: 17/12/2026 10:00 (AGENDADA); 22/12/2026 09:20 (CONFIRMADA); 28/12/2026 14:30 (AGENDADA).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeeba","medicoId":"6b1fdbdd50eeb2b05aafeeb2","inicio":"2026-12-17T12:20:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbdf1f7c3ede8a728c32","paciente":{"_id":"6b1fdbdd50eeb2b05aafeeba","nome":"Ana Beatriz Souza","cpf":"123.456.700-88","dataNascimento":"1990-03-14T15:00:00.000Z","telefone":"(83) 99901-1001","convenio":"Plano Saúde Vida","alergias":"Dipirona"},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb2","n… (97 ms)

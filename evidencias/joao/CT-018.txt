@@ -1,0 +1,9 @@
+CT-018 · Nome com 3 caracteres é aceito
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Ficha criada com 201; convênio gravado como "Particular" (padrão).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /pacientes {"nome":"Ana","cpf":"529.982.247-25","dataNascimento":"2000-01-01","telefone":"(83) 99999-0002"} → 201 {"nome":"Ana","cpf":"529.982.247-25","dataNascimento":"2000-01-01T00:00:00.000Z","sexo":"OUTRO","telefone":"(83) 99999-0002","email":"","convenio":"Particular","carteirinha":"","alergias":"","observacoes":"","_id":"6b1fdbdd1f7c3ede8a728b5c","createdAt":"2026-12-14T12:06:53.899Z","updatedAt":"2026-12… (5 ms)

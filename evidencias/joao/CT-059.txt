@@ -1,0 +1,15 @@
+CT-059 · Atestado com 16 dias é recusado
+Executado em: 14/12/2026 09:07 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Prontuário recusado com 400 ("atestadoDias: de 0 a 15"); nada foi salvo.
+
+Observações:
+- Consulta de apoio: Roberto Farias com a Dra. Helena em 14/12/2026 15:00; confirmada pela recepção (200) e iniciada pela médica (200).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeecc","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-14T18:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbe71f7c3ede8a728c85","paciente":{"_id":"6b1fdbdd50eeb2b05aafeecc","nome":"Roberto Farias","cpf":"123.462.285-83","dataNascimento":"1955-09-12T15:00:00.000Z","telefone":"(83) 99901-1006","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (84 ms)
+2. PATCH /consultas/6b1fdbe71f7c3ede8a728c85/confirmar → 200 {"_id":"6b1fdbe71f7c3ede8a728c85","paciente":{"_id":"6b1fdbdd50eeb2b05aafeecc","nome":"Roberto Farias","cpf":"123.462.285-83","dataNascimento":"1955-09-12T15:00:00.000Z","telefone":"(83) 99901-1006","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (29 ms)
+3. PATCH /consultas/6b1fdbe71f7c3ede8a728c85/iniciar → 200 {"_id":"6b1fdbe71f7c3ede8a728c85","paciente":{"_id":"6b1fdbdd50eeb2b05aafeecc","nome":"Roberto Farias","cpf":"123.462.285-83","dataNascimento":"1955-09-12T15:00:00.000Z","telefone":"(83) 99901-1006","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (16 ms)
+4. PUT /consultas/6b1fdbe71f7c3ede8a728c85/prontuario {"queixa":"tosse","diagnostico":"Resfriado comum","conduta":"repouso","atestadoDias":16} → 400 {"erro":"atestadoDias: de 0 a 15"} (11 ms)

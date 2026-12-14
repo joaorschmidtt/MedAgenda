@@ -1,0 +1,12 @@
+CT-036 · Recepção agenda com menos de 2 horas de antecedência
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Recepção agendou com 53 minutos de antecedência: 201.
+
+Observações:
+- Horário: 14/12/2026 10:00 (53 minutos de antecedência).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeed4","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-14T13:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbdf1f7c3ede8a728c12","paciente":{"_id":"6b1fdbdd50eeb2b05aafeed4","nome":"José Antônio Pereira","cpf":"123.466.753-34","dataNascimento":"1948-06-25T15:00:00.000Z","telefone":"(83) 99901-1010","convenio":"Bem Estar Saúde","alergias":"Ácido acetilsalicílico"},"medico":{"_id":"6b1fdbdd50ee… (67 ms)

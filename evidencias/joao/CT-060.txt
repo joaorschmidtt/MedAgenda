@@ -1,0 +1,10 @@
+CT-060 · Atestado com 15 dias é aceito
+Executado em: 14/12/2026 09:07 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Prontuário salvo com 200 e 15 dias de atestado no banco. A consulta foi finalizada em seguida (200, status REALIZADA) para os casos de PDF.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. PUT /consultas/6b1fdbe71f7c3ede8a728c85/prontuario {"queixa":"tosse","anamnese":"tosse há 3 dias","diagnostico":"Resfriado comum","conduta":"repouso","atestadoDias":15,"prescricao":[{"medicamento":"Paracetamol 750 mg","posologia":"1 comprimido de 6/6 … → 200 {"_id":"6b1fdbe71f7c3ede8a728c85","paciente":{"_id":"6b1fdbdd50eeb2b05aafeecc","nome":"Roberto Farias","cpf":"123.462.285-83","dataNascimento":"1955-09-12T15:00:00.000Z","telefone":"(83) 99901-1006","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (21 ms)
+2. PATCH /consultas/6b1fdbe71f7c3ede8a728c85/finalizar → 200 {"_id":"6b1fdbe71f7c3ede8a728c85","paciente":{"_id":"6b1fdbdd50eeb2b05aafeecc","nome":"Roberto Farias","cpf":"123.462.285-83","dataNascimento":"1955-09-12T15:00:00.000Z","telefone":"(83) 99901-1006","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. Helena… (27 ms)

@@ -1,0 +1,12 @@
+CT-037 · Terceira consulta futura ativa do paciente é aceita
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+3ª consulta futura (Dra. Marina, 16/12/2026 13:00) criada com 201; Luíza passou a ter 3 consultas futuras ativas.
+
+Observações:
+- Luíza ficou com 2 consultas futuras ativas antes do teste.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeec6","medicoId":"6b1fdbdd50eeb2b05aafeeb4","inicio":"2026-12-16T16:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbdf1f7c3ede8a728c21","paciente":{"_id":"6b1fdbdd50eeb2b05aafeec6","nome":"Luíza Martins Costa","cpf":"123.460.051-00","dataNascimento":"1962-01-30T15:00:00.000Z","telefone":"(83) 99901-1004","convenio":"Particular","alergias":"Penicilina"},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb4","nom… (76 ms)

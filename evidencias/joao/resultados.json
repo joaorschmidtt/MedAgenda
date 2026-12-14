@@ -1,0 +1,456 @@
+{
+  "execucao": "2026-12-14T12:06:53.533Z",
+  "resultados": [
+    {
+      "id": "CT-015",
+      "titulo": "CPF com dígitos verificadores errados é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "API respondeu 201; 1 ficha(s) criada(s) no banco. Esperado: 400 e nenhuma ficha.",
+      "notas": [],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Paciente Teste\",\"cpf\":\"123.456.789-00\",\"dataNascimento\":\"1990-05-10\",\"telefone\":\"(83) 99999-0001\"} → 201 {\"nome\":\"Paciente Teste\",\"cpf\":\"123.456.789-00\",\"dataNascimento\":\"1990-05-10T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-0001\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1fdbdd1f7c3ede8a728b58\",\"createdAt\":\"2026-12-14T12:06:53.876Z\",\"updatedA… (7 ms)"
+      ]
+    },
+    {
+      "id": "CT-016",
+      "titulo": "CPF já cadastrado é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "API respondeu 201 em vez de 409. Depois da tentativa, existem 2 fichas com o CPF 123.456.700-88 no banco: o CPF foi duplicado.",
+      "notas": [
+        "CPF usado: 123.456.700-88 (ficha de Ana Beatriz Souza)."
+      ],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Duplicado Teste\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-05-10\",\"telefone\":\"(83) 99999-0001\"} → 201 {\"nome\":\"Duplicado Teste\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-05-10T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-0001\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1fdbdd1f7c3ede8a728b5a\",\"createdAt\":\"2026-12-14T12:06:53.885Z\",\"updated… (5 ms)"
+      ]
+    },
+    {
+      "id": "CT-017",
+      "titulo": "Nome com 2 caracteres é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Recusado com 400 (\"nome: de 3 a 120 caracteres\").",
+      "notas": [],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Al\",\"cpf\":\"529.982.247-25\",\"dataNascimento\":\"2000-01-01\",\"telefone\":\"(83) 99999-0002\"} → 400 {\"erro\":\"Dados inválidos\",\"detalhes\":[\"nome: de 3 a 120 caracteres\"]} (4 ms)"
+      ]
+    },
+    {
+      "id": "CT-018",
+      "titulo": "Nome com 3 caracteres é aceito",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Ficha criada com 201; convênio gravado como \"Particular\" (padrão).",
+      "notas": [],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Ana\",\"cpf\":\"529.982.247-25\",\"dataNascimento\":\"2000-01-01\",\"telefone\":\"(83) 99999-0002\"} → 201 {\"nome\":\"Ana\",\"cpf\":\"529.982.247-25\",\"dataNascimento\":\"2000-01-01T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-0002\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1fdbdd1f7c3ede8a728b5c\",\"createdAt\":\"2026-12-14T12:06:53.899Z\",\"updatedAt\":\"2026-12… (5 ms)"
+      ]
+    },
+    {
+      "id": "CT-019",
+      "titulo": "Nome com 120 caracteres é aceito",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Ficha criada com 201; nome gravado com 120 caracteres no banco.",
+      "notas": [],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Maria aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"cpf\":\"111.444.777-35\",\"dataNascimento\":\"1980-01-01\",\"telefone\":\"(83)… → 201 {\"nome\":\"Maria aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"cpf\":\"111.444.777-35\",\"dataNascimento\":\"1980-01-01T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-0003\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alerg… (5 ms)"
+      ]
+    },
+    {
+      "id": "CT-020",
+      "titulo": "Nome com 121 caracteres é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Recusado com 400 (\"nome: de 3 a 120 caracteres\").",
+      "notas": [],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Maria aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"cpf\":\"390.533.447-05\",\"dataNascimento\":\"1980-01-01\",\"telefone\":\"(83… → 400 {\"erro\":\"Dados inválidos\",\"detalhes\":[\"nome: de 3 a 120 caracteres\"]} (2 ms)"
+      ]
+    },
+    {
+      "id": "CT-021",
+      "titulo": "Data de nascimento posterior a hoje é recusada",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Nascimento em 15/12/2026 (amanhã): API respondeu 201 e a ficha foi criada com data futura. Nascimento hoje: 201. Esperado: 400 para amanhã e 201 para hoje.",
+      "notas": [],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Nascimento Futuro\",\"cpf\":\"700.007.919-38\",\"dataNascimento\":\"2026-12-15\",\"telefone\":\"(83) 99999-0005\"} → 201 {\"nome\":\"Nascimento Futuro\",\"cpf\":\"700.007.919-38\",\"dataNascimento\":\"2026-12-15T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-0005\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1fdbdd1f7c3ede8a728b60\",\"createdAt\":\"2026-12-14T12:06:53.914Z\",\"updat… (4 ms)",
+        "POST /pacientes {\"nome\":\"Nascimento Hoje\",\"cpf\":\"700.015.838-75\",\"dataNascimento\":\"2026-12-14\",\"telefone\":\"(83) 99999-0006\"} → 201 {\"nome\":\"Nascimento Hoje\",\"cpf\":\"700.015.838-75\",\"dataNascimento\":\"2026-12-14T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-0006\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1fdbdd1f7c3ede8a728b62\",\"createdAt\":\"2026-12-14T12:06:53.919Z\",\"updated… (4 ms)"
+      ]
+    },
+    {
+      "id": "CT-022",
+      "titulo": "Telefone fora do formato (83) 99999-9999 é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Telefone \"83999990004\" aceito: API respondeu 201 e a ficha foi criada com telefone \"83999990004\". Esperado: 400 (formato (83) 99999-9999).",
+      "notas": [],
+      "requisicoes": [
+        "POST /pacientes {\"nome\":\"Telefone Sem Mascara\",\"cpf\":\"700.023.757-02\",\"dataNascimento\":\"1990-01-01\",\"telefone\":\"83999990004\"} → 201 {\"nome\":\"Telefone Sem Mascara\",\"cpf\":\"700.023.757-02\",\"dataNascimento\":\"1990-01-01T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"83999990004\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1fdbdd1f7c3ede8a728b64\",\"createdAt\":\"2026-12-14T12:06:53.923Z\",\"update… (4 ms)"
+      ]
+    },
+    {
+      "id": "CT-023",
+      "titulo": "Busca de paciente por nome e por CPF",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Nome: ok; CPF: 0 resultado(s); vazio: ok.",
+      "notas": [],
+      "requisicoes": [
+        "GET /pacientes?busca=Roberto → 200 [{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1006\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"Hipertenso, usa losartana\",\"createdAt\":\"2026-12-14T12… (9 ms)",
+        "GET /pacientes?busca=12345670088 → 200 [] (7 ms)",
+        "GET /pacientes?busca=zzzz → 200 [] (8 ms)"
+      ]
+    },
+    {
+      "id": "CT-024",
+      "titulo": "Duração de consulta fora do conjunto 15/20/30/40/60 é recusada",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Edição recusada com 400 (\"duracaoConsulta: 15, 20, 30, 40 ou 60 minutos\"); duração do Dr. Ricardo continua 40 minutos.",
+      "notas": [
+        "A tela de edição oferece só 15, 20, 30, 40 e 60 minutos (lista de seleção); o valor 25 foi enviado direto pela API."
+      ],
+      "requisicoes": [
+        "PUT /usuarios/6b1fdbdd50eeb2b05aafeeb2 {\"duracaoConsulta\":25} → 400 {\"erro\":\"Dados inválidos\",\"detalhes\":[\"duracaoConsulta: 15, 20, 30, 40 ou 60 minutos\"]} (5 ms)"
+      ]
+    },
+    {
+      "id": "CT-025",
+      "titulo": "Valor da consulta igual a zero é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Valor 0,00 recusado com 400 (\"valorConsulta: maior que zero\"); 0,01 aceito com 200; valor restaurado para R$ 250,00.",
+      "notas": [],
+      "requisicoes": [
+        "PUT /usuarios/6b1fdbdd50eeb2b05aafeeb4 {\"valorConsulta\":0} → 400 {\"erro\":\"Dados inválidos\",\"detalhes\":[\"valorConsulta: maior que zero\"]} (4 ms)",
+        "PUT /usuarios/6b1fdbdd50eeb2b05aafeeb4 {\"valorConsulta\":0.01} → 200 {\"_id\":\"6b1fdbdd50eeb2b05aafeeb4\",\"nome\":\"Dra. Marina Duarte\",\"email\":\"marina.duarte@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2003\",\"ativo\":true,\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\",\"valorConsulta\":0.01,\"duracaoConsulta\":20,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"13:00\",\"fim\":\"… (8 ms)",
+        "PUT /usuarios/6b1fdbdd50eeb2b05aafeeb4 {\"valorConsulta\":250} → 200 {\"_id\":\"6b1fdbdd50eeb2b05aafeeb4\",\"nome\":\"Dra. Marina Duarte\",\"email\":\"marina.duarte@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2003\",\"ativo\":true,\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\",\"valorConsulta\":250,\"duracaoConsulta\":20,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"13:00\",\"fim\":\"1… (6 ms)"
+      ]
+    },
+    {
+      "id": "CT-026",
+      "titulo": "CRM fora do formato CRM/UF 12345 é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Edição recusada com 400 (\"crm: formato CRM/UF 12345\"); CRM continua \"CRM/PB 10234\".",
+      "notas": [],
+      "requisicoes": [
+        "PUT /usuarios/6b1fdbdd50eeb2b05aafeeb0 {\"crm\":\"12345-PB\"} → 400 {\"erro\":\"Dados inválidos\",\"detalhes\":[\"crm: formato CRM/UF 12345\"]} (5 ms)"
+      ]
+    },
+    {
+      "id": "CT-027",
+      "titulo": "Horários livres da pediatra respeitam agenda e duração",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Lista com 14 horários de 13:00 a 17:40, de 20 em 20 minutos, sem os ocupados (13:40).",
+      "notas": [
+        "Data consultada: 16/12/2026 (quarta-feira). Ocupados nesse dia: 13:40."
+      ],
+      "requisicoes": [
+        "GET /medicos/6b1fdbdd50eeb2b05aafeeb4/horarios?data=2026-12-16 → 200 {\"data\":\"2026-12-16\",\"duracao\":20,\"horarios\":[\"2026-12-16T16:00:00.000Z\",\"2026-12-16T16:20:00.000Z\",\"2026-12-16T17:00:00.000Z\",\"2026-12-16T17:20:00.000Z\",\"2026-12-16T17:40:00.000Z\",\"2026-12-16T18:00:00.000Z\",\"2026-12-16T18:20:00.000Z\",\"2026-12-16T18:40:00.000Z\",\"2026-12-16T19:00:00.000Z\",\"2026-12-16… (29 ms)"
+      ]
+    },
+    {
+      "id": "CT-028",
+      "titulo": "Agendamento em dia em que o médico não atende é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Recusado com 422 e mensagem \"Horário fora da agenda do médico\" (segunda 21/12/2026, 09:00, Dr. Ricardo atende ter e qui).",
+      "notas": [],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeecc\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb2\",\"inicio\":\"2026-12-21T12:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 422 {\"erro\":\"Horário fora da agenda do médico\"} (6 ms)"
+      ]
+    },
+    {
+      "id": "CT-029",
+      "titulo": "Encaixe que termina exatamente no fim do bloco é aceito",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Consulta criada com 201 em 15/12/2026, das 11:30 às 12:00, status AGENDADA.",
+      "notas": [],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeed0\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-15T14:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728b7b\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeed0\",\"nome\":\"Thiago Barbosa\",\"cpf\":\"123.464.519-08\",\"dataNascimento\":\"2001-12-18T14:00:00.000Z\",\"telefone\":\"(83) 99901-1008\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (87 ms)"
+      ]
+    },
+    {
+      "id": "CT-030",
+      "titulo": "Encaixe que ultrapassa o fim do bloco em 1 minuto é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Encaixe às 11:31 de 16/12/2026 aceito com 201: a consulta foi criada das 11:31 às 12:01, 1 minuto além do bloco das 08:00–12:00. Esperado: 422.",
+      "notas": [],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeed0\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-16T14:31:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728b8a\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeed0\",\"nome\":\"Thiago Barbosa\",\"cpf\":\"123.464.519-08\",\"dataNascimento\":\"2001-12-18T14:00:00.000Z\",\"telefone\":\"(83) 99901-1008\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (84 ms)"
+      ]
+    },
+    {
+      "id": "CT-031",
+      "titulo": "Encaixe que se sobrepõe parcialmente a outra consulta é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Primeira consulta 09:00 → 201; encaixe 09:15 → 201. Ficaram 2 consultas ativas da Dra. Helena sobrepostas entre 09:00 e 09:45 de 17/12/2026. Esperado: 409 no encaixe.",
+      "notas": [],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeecc\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-17T12:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728b99\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (86 ms)",
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeece\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-17T12:15:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728ba8\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeece\",\"nome\":\"Patrícia Gomes\",\"cpf\":\"123.463.402-35\",\"dataNascimento\":\"1993-04-04T15:00:00.000Z\",\"telefone\":\"(83) 99901-1007\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (99 ms)"
+      ]
+    },
+    {
+      "id": "CT-032",
+      "titulo": "Horário cancelado volta a ficar livre",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "José agendado às 15:00 de 21/12/2026 (201), cancelado (200); 15:00 voltou à lista de horários livres; Miguel agendado no mesmo horário (201).",
+      "notas": [],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeed4\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-21T18:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728bb7\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeed4\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"telefone\":\"(83) 99901-1010\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"Ácido acetilsalicílico\"},\"medico\":{\"_id\":\"6b1fdbdd50ee… (91 ms)",
+        "PATCH /consultas/6b1fdbde1f7c3ede8a728bb7/cancelar {\"motivo\":\"teste\"} → 200 {\"_id\":\"6b1fdbde1f7c3ede8a728bb7\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeed4\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"telefone\":\"(83) 99901-1010\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"Ácido acetilsalicílico\"},\"medico\":{\"_id\":\"6b1fdbdd50ee… (32 ms)",
+        "GET /medicos/6b1fdbdd50eeb2b05aafeeb0/horarios?data=2026-12-21 → 200 {\"data\":\"2026-12-21\",\"duracao\":30,\"horarios\":[\"2026-12-21T11:00:00.000Z\",\"2026-12-21T12:00:00.000Z\",\"2026-12-21T12:30:00.000Z\",\"2026-12-21T13:00:00.000Z\",\"2026-12-21T13:30:00.000Z\",\"2026-12-21T14:00:00.000Z\",\"2026-12-21T14:30:00.000Z\",\"2026-12-21T17:00:00.000Z\",\"2026-12-21T17:30:00.000Z\",\"2026-12-21… (37 ms)",
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeeca\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-21T18:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728bd2\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeca\",\"nome\":\"Miguel Duarte Neves\",\"cpf\":\"123.461.168-66\",\"dataNascimento\":\"2019-05-09T15:00:00.000Z\",\"telefone\":\"(83) 99901-1005\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"… (68 ms)"
+      ]
+    },
+    {
+      "id": "CT-033",
+      "titulo": "Agendamento em data passada é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Agendamento para 11/12/2026 09:00 (data passada) aceito com 201: a consulta foi criada com status AGENDADA. Esperado: 422 (data e hora futuras).",
+      "notas": [],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeecc\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-11T12:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728be1\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (76 ms)"
+      ]
+    },
+    {
+      "id": "CT-034",
+      "titulo": "Paciente não agenda pelo portal com 1h59 de antecedência",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Paciente carlos.lima agendou pelo portal com 1h23 de antecedência e a API aceitou (201). Esperado: 422 (mínimo de 2 horas).",
+      "notas": [
+        "Horário escolhido: 14/12/2026 10:30, antecedência de 1h23."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-14T13:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbde1f7c3ede8a728bf0\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeebe\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (80 ms)"
+      ]
+    },
+    {
+      "id": "CT-035",
+      "titulo": "Paciente agenda pelo portal com 2h00 de antecedência",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Consulta criada com 201 com 2h23 de antecedência.",
+      "notas": [
+        "Horário escolhido: 14/12/2026 11:30, antecedência de 2h23 (o mais perto possível de 2h00)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-14T14:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbdf1f7c3ede8a728c01\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeebe\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (72 ms)"
+      ]
+    },
+    {
+      "id": "CT-036",
+      "titulo": "Recepção agenda com menos de 2 horas de antecedência",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Recepção agendou com 53 minutos de antecedência: 201.",
+      "notas": [
+        "Horário: 14/12/2026 10:00 (53 minutos de antecedência)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeed4\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-14T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbdf1f7c3ede8a728c12\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeed4\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"telefone\":\"(83) 99901-1010\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"Ácido acetilsalicílico\"},\"medico\":{\"_id\":\"6b1fdbdd50ee… (67 ms)"
+      ]
+    },
+    {
+      "id": "CT-037",
+      "titulo": "Terceira consulta futura ativa do paciente é aceita",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "3ª consulta futura (Dra. Marina, 16/12/2026 13:00) criada com 201; Luíza passou a ter 3 consultas futuras ativas.",
+      "notas": [
+        "Luíza ficou com 2 consultas futuras ativas antes do teste."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeec6\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb4\",\"inicio\":\"2026-12-16T16:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbdf1f7c3ede8a728c21\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeec6\",\"nome\":\"Luíza Martins Costa\",\"cpf\":\"123.460.051-00\",\"dataNascimento\":\"1962-01-30T15:00:00.000Z\",\"telefone\":\"(83) 99901-1004\",\"convenio\":\"Particular\",\"alergias\":\"Penicilina\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb4\",\"nom… (76 ms)"
+      ]
+    },
+    {
+      "id": "CT-038",
+      "titulo": "Quarta consulta futura ativa é recusada, mesmo agendada pela recepção",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "4ª consulta aceita com 201: a Ana passou a ter 4 consultas futuras ativas (agendadas + confirmadas). Esperado: 422 (limite de 3). Observação: entre as 3 anteriores havia 1 CONFIRMADA(s), que o sistema parece não contar no limite.",
+      "notas": [
+        "Antes do teste, a Ana tinha 3 consultas futuras ativas: 17/12/2026 10:00 (AGENDADA); 22/12/2026 09:20 (CONFIRMADA); 28/12/2026 14:30 (AGENDADA)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeeba\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb2\",\"inicio\":\"2026-12-17T12:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbdf1f7c3ede8a728c32\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeba\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb2\",\"n… (97 ms)"
+      ]
+    },
+    {
+      "id": "CT-039",
+      "titulo": "Primeira consulta cobra o valor do médico",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Consulta criada com 201 (Dr. Ricardo, 15/12/2026 10:00), tipo Primeira consulta, valor R$ 350,00.",
+      "notas": [
+        "No seed, Miguel é do convênio \"Plano Saúde Vida\"; para o caso de paciente Particular foi usado Thiago Barbosa (Particular)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeed0\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb2\",\"inicio\":\"2026-12-15T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbdf1f7c3ede8a728c43\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeed0\",\"nome\":\"Thiago Barbosa\",\"cpf\":\"123.464.519-08\",\"dataNascimento\":\"2001-12-18T14:00:00.000Z\",\"telefone\":\"(83) 99901-1008\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb2\",\"nome\":\"Dr. Ricardo… (95 ms)"
+      ]
+    },
+    {
+      "id": "CT-040",
+      "titulo": "Retorno com consulta realizada com o mesmo médico há 30 dias ou menos é gratuito",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Retorno criado com 201 em 25/12/2026 10:00, tipo RETORNO, valor R$ 0,00.",
+      "notas": [
+        "Paciente: Fernanda Rocha Alves. Consulta REALIZADA com Dra. Helena Costa em 26/11/2026 10:00. Retorno marcado para 25/12/2026 10:00, 29 dias depois (dia de atendimento do médico mais perto do 30º dia, sem passar dele)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeec2\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-25T13:00:00.000Z\",\"tipo\":\"RETORNO\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbe11f7c3ede8a728c58\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeec2\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"telefone\":\"(83) 99901-1003\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":… (99 ms)"
+      ]
+    },
+    {
+      "id": "CT-041",
+      "titulo": "Retorno 31 dias após a consulta realizada é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Recusado com 422 (\"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias\").",
+      "notas": [
+        "Paciente: Fernanda Rocha Alves. Consulta REALIZADA com Dr. Ricardo Alves em 10/12/2026 12:00. Retorno tentado em 12/01/2027 12:00, 33 dias depois (primeiro dia de atendimento do médico a partir do 31º dia). Consultas do paciente com esse médico nos 30 dias anteriores ao retorno: nenhuma."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeec2\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb2\",\"inicio\":\"2027-01-12T15:00:00.000Z\",\"tipo\":\"RETORNO\",\"motivo\":\"teste\"} → 422 {\"erro\":\"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias\"} (79 ms)"
+      ]
+    },
+    {
+      "id": "CT-042",
+      "titulo": "Retorno com médico diferente do da consulta realizada é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Passou",
+      "obtido": "Recusado com 422 (\"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias\").",
+      "notas": [
+        "Paciente: Patrícia Gomes. Consulta realizada com Dra. Helena Costa em 14/12/2026 08:00; retorno tentado com Dr. Ricardo Alves em 29/12/2026 10:00 (dentro dos 30 dias). O paciente não tem nenhuma consulta com Dr. Ricardo Alves nos 30 dias anteriores."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeece\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb2\",\"inicio\":\"2026-12-29T13:00:00.000Z\",\"tipo\":\"RETORNO\",\"motivo\":\"teste\"} → 422 {\"erro\":\"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias\"} (80 ms)"
+      ]
+    },
+    {
+      "id": "CT-043",
+      "titulo": "Retorno baseado em consulta com status Faltou é recusado",
+      "data": "14/12/2026 09:06",
+      "situacao": "Falhou",
+      "obtido": "Retorno aceito com 201 e valor R$ 0, embora o paciente não tenha nenhuma consulta REALIZADA com Dra. Helena Costa nos 30 dias anteriores, só FALTOU, CONFIRMADA, CONFIRMADA, AGENDADA, AGENDADA. Esperado: 422 (retorno exige consulta realizada).",
+      "notas": [
+        "Paciente: Carlos Eduardo Lima. Falta com Dra. Helena Costa em 08/12/2026 16:00. Retorno tentado em 04/01/2027 08:00. Consultas do paciente com esse médico nos 30 dias anteriores: 08/12/2026 16:00 FALTOU; 14/12/2026 16:00 CONFIRMADA; 14/12/2026 14:00 CONFIRMADA; 14/12/2026 10:30 AGENDADA; 14/12/2026 11:30 AGENDADA (nenhuma REALIZADA)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeebe\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2027-01-04T11:00:00.000Z\",\"tipo\":\"RETORNO\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbe71f7c3ede8a728c6f\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeebe\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (109 ms)"
+      ]
+    },
+    {
+      "id": "CT-044",
+      "titulo": "Retorno de paciente sem nenhuma consulta realizada é recusado",
+      "data": "14/12/2026 09:07",
+      "situacao": "Passou",
+      "obtido": "Recusado com 422 (\"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias\").",
+      "notas": [
+        "Paciente: ficha \"Ana\" criada no CT-018, com 0 consultas no banco (José tem histórico no seed, por isso não foi usado)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd1f7c3ede8a728b5c\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-15T19:30:00.000Z\",\"tipo\":\"RETORNO\",\"motivo\":\"teste\"} → 422 {\"erro\":\"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias\"} (84 ms)"
+      ]
+    },
+    {
+      "id": "CT-059",
+      "titulo": "Atestado com 16 dias é recusado",
+      "data": "14/12/2026 09:07",
+      "situacao": "Passou",
+      "obtido": "Prontuário recusado com 400 (\"atestadoDias: de 0 a 15\"); nada foi salvo.",
+      "notas": [
+        "Consulta de apoio: Roberto Farias com a Dra. Helena em 14/12/2026 15:00; confirmada pela recepção (200) e iniciada pela médica (200)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeecc\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-14T18:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbe71f7c3ede8a728c85\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (84 ms)",
+        "PATCH /consultas/6b1fdbe71f7c3ede8a728c85/confirmar → 200 {\"_id\":\"6b1fdbe71f7c3ede8a728c85\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (29 ms)",
+        "PATCH /consultas/6b1fdbe71f7c3ede8a728c85/iniciar → 200 {\"_id\":\"6b1fdbe71f7c3ede8a728c85\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (16 ms)",
+        "PUT /consultas/6b1fdbe71f7c3ede8a728c85/prontuario {\"queixa\":\"tosse\",\"diagnostico\":\"Resfriado comum\",\"conduta\":\"repouso\",\"atestadoDias\":16} → 400 {\"erro\":\"atestadoDias: de 0 a 15\"} (11 ms)"
+      ]
+    },
+    {
+      "id": "CT-060",
+      "titulo": "Atestado com 15 dias é aceito",
+      "data": "14/12/2026 09:07",
+      "situacao": "Passou",
+      "obtido": "Prontuário salvo com 200 e 15 dias de atestado no banco. A consulta foi finalizada em seguida (200, status REALIZADA) para os casos de PDF.",
+      "notas": [],
+      "requisicoes": [
+        "PUT /consultas/6b1fdbe71f7c3ede8a728c85/prontuario {\"queixa\":\"tosse\",\"anamnese\":\"tosse há 3 dias\",\"diagnostico\":\"Resfriado comum\",\"conduta\":\"repouso\",\"atestadoDias\":15,\"prescricao\":[{\"medicamento\":\"Paracetamol 750 mg\",\"posologia\":\"1 comprimido de 6/6 … → 200 {\"_id\":\"6b1fdbe71f7c3ede8a728c85\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (21 ms)",
+        "PATCH /consultas/6b1fdbe71f7c3ede8a728c85/finalizar → 200 {\"_id\":\"6b1fdbe71f7c3ede8a728c85\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (27 ms)"
+      ]
+    },
+    {
+      "id": "CT-061",
+      "titulo": "Atestado com −1 dia é recusado",
+      "data": "14/12/2026 09:07",
+      "situacao": "Falhou",
+      "obtido": "Prontuário com atestadoDias = -1 aceito com 200; no banco ficou gravado atestadoDias = -1. Esperado: 400 (RN13: inteiro de 0 a 15).",
+      "notas": [],
+      "requisicoes": [
+        "PUT /consultas/6b1fdbe71f7c3ede8a728c85/prontuario {\"queixa\":\"tosse\",\"diagnostico\":\"Resfriado comum\",\"conduta\":\"repouso\",\"atestadoDias\":-1} → 200 {\"_id\":\"6b1fdbe71f7c3ede8a728c85\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeecc\",\"nome\":\"Roberto Farias\",\"cpf\":\"123.462.285-83\",\"dataNascimento\":\"1955-09-12T15:00:00.000Z\",\"telefone\":\"(83) 99901-1006\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. Helena… (18 ms)"
+      ]
+    },
+    {
+      "id": "CT-063",
+      "titulo": "Comprovante e receita trazem os dados exigidos",
+      "data": "14/12/2026 09:07",
+      "situacao": "Falhou",
+      "obtido": "Comprovante 200, receita 200. Conferência: Comprovante · cabeçalho da clínica: presente; Comprovante · nome do paciente: presente; Comprovante · data 14/12/2026 15:00: presente; Receita · cabeçalho da clínica: presente; Receita · nome do paciente: presente; Receita · nome da médica: presente; Receita · CRM: presente; Receita · prescrição: presente; Receita · data 14/12/2026 15:00: presente.",
+      "notas": [
+        "PDFs salvos em evidencias-joao/CT-063-comprovante.pdf e CT-063-receita.pdf.",
+        "A data aparece nos PDFs como \"14/12/2026, 15:00\" (com vírgula), e não no formato \"dd/mm/aaaa hh:mm\" pedido pela RN19."
+      ],
+      "requisicoes": [
+        "GET /consultas/6b1fdbe71f7c3ede8a728c85/comprovante.pdf → 200 [PDF 2209 bytes] (18 ms)",
+        "GET /consultas/6b1fdbe71f7c3ede8a728c85/receita.pdf → 200 [PDF 2167 bytes] (23 ms)"
+      ]
+    },
+    {
+      "id": "CT-064",
+      "titulo": "Receita não é emitida para consulta sem prescrição",
+      "data": "14/12/2026 09:07",
+      "situacao": "Passou",
+      "obtido": "Consulta finalizada sem prescrição (200); pedido da receita recusado com 404 (\"Consulta sem prescrição\"); nenhum PDF gerado (interpretação I-04: 404 ou 422).",
+      "notas": [
+        "Consulta de apoio: Patrícia Gomes com a Dra. Helena em 14/12/2026 15:00; confirmada pela recepção (200) e iniciada pela médica (200)."
+      ],
+      "requisicoes": [
+        "POST /consultas {\"pacienteId\":\"6b1fdbdd50eeb2b05aafeece\",\"medicoId\":\"6b1fdbdd50eeb2b05aafeeb0\",\"inicio\":\"2026-12-14T18:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"motivo\":\"teste\"} → 201 {\"_id\":\"6b1fdbe81f7c3ede8a728cb9\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeece\",\"nome\":\"Patrícia Gomes\",\"cpf\":\"123.463.402-35\",\"dataNascimento\":\"1993-04-04T15:00:00.000Z\",\"telefone\":\"(83) 99901-1007\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (87 ms)",
+        "PATCH /consultas/6b1fdbe81f7c3ede8a728cb9/confirmar → 200 {\"_id\":\"6b1fdbe81f7c3ede8a728cb9\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeece\",\"nome\":\"Patrícia Gomes\",\"cpf\":\"123.463.402-35\",\"dataNascimento\":\"1993-04-04T15:00:00.000Z\",\"telefone\":\"(83) 99901-1007\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (30 ms)",
+        "PATCH /consultas/6b1fdbe81f7c3ede8a728cb9/iniciar → 200 {\"_id\":\"6b1fdbe81f7c3ede8a728cb9\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeece\",\"nome\":\"Patrícia Gomes\",\"cpf\":\"123.463.402-35\",\"dataNascimento\":\"1993-04-04T15:00:00.000Z\",\"telefone\":\"(83) 99901-1007\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (18 ms)",
+        "PUT /consultas/6b1fdbe81f7c3ede8a728cb9/prontuario {\"queixa\":\"check-up\",\"diagnostico\":\"Paciente hígido\",\"conduta\":\"exames de rotina\",\"atestadoDias\":0} → 200 {\"_id\":\"6b1fdbe81f7c3ede8a728cb9\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeece\",\"nome\":\"Patrícia Gomes\",\"cpf\":\"123.463.402-35\",\"dataNascimento\":\"1993-04-04T15:00:00.000Z\",\"telefone\":\"(83) 99901-1007\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (24 ms)",
+        "PATCH /consultas/6b1fdbe81f7c3ede8a728cb9/finalizar → 200 {\"_id\":\"6b1fdbe81f7c3ede8a728cb9\",\"paciente\":{\"_id\":\"6b1fdbdd50eeb2b05aafeece\",\"nome\":\"Patrícia Gomes\",\"cpf\":\"123.463.402-35\",\"dataNascimento\":\"1993-04-04T15:00:00.000Z\",\"telefone\":\"(83) 99901-1007\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b1fdbdd50eeb2b05aafeeb0\",\"nome\":\"Dra. H… (32 ms)",
+        "GET /consultas/6b1fdbe81f7c3ede8a728cb9/receita.pdf → 404 {\"erro\":\"Consulta sem prescrição\"} (9 ms)"
+      ]
+    },
+    {
+      "id": "CT-065",
+      "titulo": "Atestado não é emitido para consulta ainda não realizada",
+      "data": "14/12/2026 09:07",
+      "situacao": "Passou",
+      "obtido": "Consulta da Ana em 17/12/2026 09:20 (AGENDADA): atestado recusado com 422 (\"Documento disponível após a consulta\"); comprovante baixado com 200 (application/pdf, 2220 bytes).",
+      "notas": [],
+      "requisicoes": [
+        "GET /consultas/6b1fdbdf1f7c3ede8a728c32/atestado.pdf → 422 {\"erro\":\"Documento disponível após a consulta\"} (12 ms)",
+        "GET /consultas/6b1fdbdf1f7c3ede8a728c32/comprovante.pdf → 200 [PDF 2220 bytes] (18 ms)"
+      ]
+    }
+  ]
+}

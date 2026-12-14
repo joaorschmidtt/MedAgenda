@@ -1,0 +1,9 @@
+CT-026 · CRM fora do formato CRM/UF 12345 é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Edição recusada com 400 ("crm: formato CRM/UF 12345"); CRM continua "CRM/PB 10234".
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. PUT /usuarios/6b1fdbdd50eeb2b05aafeeb0 {"crm":"12345-PB"} → 400 {"erro":"Dados inválidos","detalhes":["crm: formato CRM/UF 12345"]} (5 ms)

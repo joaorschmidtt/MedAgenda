@@ -1,0 +1,14 @@
+CT-063 · Comprovante e receita trazem os dados exigidos
+Executado em: 14/12/2026 09:07 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Comprovante 200, receita 200. Conferência: Comprovante · cabeçalho da clínica: presente; Comprovante · nome do paciente: presente; Comprovante · data 14/12/2026 15:00: presente; Receita · cabeçalho da clínica: presente; Receita · nome do paciente: presente; Receita · nome da médica: presente; Receita · CRM: presente; Receita · prescrição: presente; Receita · data 14/12/2026 15:00: presente.
+
+Observações:
+- PDFs salvos em evidencias-joao/CT-063-comprovante.pdf e CT-063-receita.pdf.
+- A data aparece nos PDFs como "14/12/2026, 15:00" (com vírgula), e não no formato "dd/mm/aaaa hh:mm" pedido pela RN19.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. GET /consultas/6b1fdbe71f7c3ede8a728c85/comprovante.pdf → 200 [PDF 2209 bytes] (18 ms)
+2. GET /consultas/6b1fdbe71f7c3ede8a728c85/receita.pdf → 200 [PDF 2167 bytes] (23 ms)

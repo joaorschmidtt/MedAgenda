@@ -1,0 +1,9 @@
+CT-022 · Telefone fora do formato (83) 99999-9999 é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Telefone "83999990004" aceito: API respondeu 201 e a ficha foi criada com telefone "83999990004". Esperado: 400 (formato (83) 99999-9999).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /pacientes {"nome":"Telefone Sem Mascara","cpf":"700.023.757-02","dataNascimento":"1990-01-01","telefone":"83999990004"} → 201 {"nome":"Telefone Sem Mascara","cpf":"700.023.757-02","dataNascimento":"1990-01-01T00:00:00.000Z","sexo":"OUTRO","telefone":"83999990004","email":"","convenio":"Particular","carteirinha":"","alergias":"","observacoes":"","_id":"6b1fdbdd1f7c3ede8a728b64","createdAt":"2026-12-14T12:06:53.923Z","update… (4 ms)

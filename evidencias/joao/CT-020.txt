@@ -1,0 +1,9 @@
+CT-020 · Nome com 121 caracteres é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Recusado com 400 ("nome: de 3 a 120 caracteres").
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /pacientes {"nome":"Maria aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","cpf":"390.533.447-05","dataNascimento":"1980-01-01","telefone":"(83… → 400 {"erro":"Dados inválidos","detalhes":["nome: de 3 a 120 caracteres"]} (2 ms)

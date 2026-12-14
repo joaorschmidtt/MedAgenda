@@ -1,0 +1,12 @@
+CT-043 · Retorno baseado em consulta com status Faltou é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Retorno aceito com 201 e valor R$ 0, embora o paciente não tenha nenhuma consulta REALIZADA com Dra. Helena Costa nos 30 dias anteriores, só FALTOU, CONFIRMADA, CONFIRMADA, AGENDADA, AGENDADA. Esperado: 422 (retorno exige consulta realizada).
+
+Observações:
+- Paciente: Carlos Eduardo Lima. Falta com Dra. Helena Costa em 08/12/2026 16:00. Retorno tentado em 04/01/2027 08:00. Consultas do paciente com esse médico nos 30 dias anteriores: 08/12/2026 16:00 FALTOU; 14/12/2026 16:00 CONFIRMADA; 14/12/2026 14:00 CONFIRMADA; 14/12/2026 10:30 AGENDADA; 14/12/2026 11:30 AGENDADA (nenhuma REALIZADA).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeebe","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2027-01-04T11:00:00.000Z","tipo":"RETORNO","motivo":"teste"} → 201 {"_id":"6b1fdbe71f7c3ede8a728c6f","paciente":{"_id":"6b1fdbdd50eeb2b05aafeebe","nome":"Carlos Eduardo Lima","cpf":"123.457.817-42","dataNascimento":"1978-11-02T15:00:00.000Z","telefone":"(83) 99901-1002","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (109 ms)

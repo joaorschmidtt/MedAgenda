@@ -1,0 +1,9 @@
+CT-017 · Nome com 2 caracteres é recusado
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Recusado com 400 ("nome: de 3 a 120 caracteres").
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /pacientes {"nome":"Al","cpf":"529.982.247-25","dataNascimento":"2000-01-01","telefone":"(83) 99999-0002"} → 400 {"erro":"Dados inválidos","detalhes":["nome: de 3 a 120 caracteres"]} (4 ms)

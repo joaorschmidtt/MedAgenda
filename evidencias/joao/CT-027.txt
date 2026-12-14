@@ -1,0 +1,12 @@
+CT-027 · Horários livres da pediatra respeitam agenda e duração
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Lista com 14 horários de 13:00 a 17:40, de 20 em 20 minutos, sem os ocupados (13:40).
+
+Observações:
+- Data consultada: 16/12/2026 (quarta-feira). Ocupados nesse dia: 13:40.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. GET /medicos/6b1fdbdd50eeb2b05aafeeb4/horarios?data=2026-12-16 → 200 {"data":"2026-12-16","duracao":20,"horarios":["2026-12-16T16:00:00.000Z","2026-12-16T16:20:00.000Z","2026-12-16T17:00:00.000Z","2026-12-16T17:20:00.000Z","2026-12-16T17:40:00.000Z","2026-12-16T18:00:00.000Z","2026-12-16T18:20:00.000Z","2026-12-16T18:40:00.000Z","2026-12-16T19:00:00.000Z","2026-12-16… (29 ms)

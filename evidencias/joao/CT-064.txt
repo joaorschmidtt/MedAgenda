@@ -1,0 +1,17 @@
+CT-064 · Receita não é emitida para consulta sem prescrição
+Executado em: 14/12/2026 09:07 (horário de Brasília)
+Situação: Passou
+
+Resultado obtido:
+Consulta finalizada sem prescrição (200); pedido da receita recusado com 404 ("Consulta sem prescrição"); nenhum PDF gerado (interpretação I-04: 404 ou 422).
+
+Observações:
+- Consulta de apoio: Patrícia Gomes com a Dra. Helena em 14/12/2026 15:00; confirmada pela recepção (200) e iniciada pela médica (200).
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"pacienteId":"6b1fdbdd50eeb2b05aafeece","medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-14T18:00:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbe81f7c3ede8a728cb9","paciente":{"_id":"6b1fdbdd50eeb2b05aafeece","nome":"Patrícia Gomes","cpf":"123.463.402-35","dataNascimento":"1993-04-04T15:00:00.000Z","telefone":"(83) 99901-1007","convenio":"Bem Estar Saúde","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (87 ms)
+2. PATCH /consultas/6b1fdbe81f7c3ede8a728cb9/confirmar → 200 {"_id":"6b1fdbe81f7c3ede8a728cb9","paciente":{"_id":"6b1fdbdd50eeb2b05aafeece","nome":"Patrícia Gomes","cpf":"123.463.402-35","dataNascimento":"1993-04-04T15:00:00.000Z","telefone":"(83) 99901-1007","convenio":"Bem Estar Saúde","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (30 ms)
+3. PATCH /consultas/6b1fdbe81f7c3ede8a728cb9/iniciar → 200 {"_id":"6b1fdbe81f7c3ede8a728cb9","paciente":{"_id":"6b1fdbdd50eeb2b05aafeece","nome":"Patrícia Gomes","cpf":"123.463.402-35","dataNascimento":"1993-04-04T15:00:00.000Z","telefone":"(83) 99901-1007","convenio":"Bem Estar Saúde","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (18 ms)
+4. PUT /consultas/6b1fdbe81f7c3ede8a728cb9/prontuario {"queixa":"check-up","diagnostico":"Paciente hígido","conduta":"exames de rotina","atestadoDias":0} → 200 {"_id":"6b1fdbe81f7c3ede8a728cb9","paciente":{"_id":"6b1fdbdd50eeb2b05aafeece","nome":"Patrícia Gomes","cpf":"123.463.402-35","dataNascimento":"1993-04-04T15:00:00.000Z","telefone":"(83) 99901-1007","convenio":"Bem Estar Saúde","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (24 ms)
+5. PATCH /consultas/6b1fdbe81f7c3ede8a728cb9/finalizar → 200 {"_id":"6b1fdbe81f7c3ede8a728cb9","paciente":{"_id":"6b1fdbdd50eeb2b05aafeece","nome":"Patrícia Gomes","cpf":"123.463.402-35","dataNascimento":"1993-04-04T15:00:00.000Z","telefone":"(83) 99901-1007","convenio":"Bem Estar Saúde","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (32 ms)
+6. GET /consultas/6b1fdbe81f7c3ede8a728cb9/receita.pdf → 404 {"erro":"Consulta sem prescrição"} (9 ms)

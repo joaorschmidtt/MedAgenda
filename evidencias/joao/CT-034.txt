@@ -1,0 +1,12 @@
+CT-034 · Paciente não agenda pelo portal com 1h59 de antecedência
+Executado em: 14/12/2026 09:06 (horário de Brasília)
+Situação: Falhou
+
+Resultado obtido:
+Paciente carlos.lima agendou pelo portal com 1h23 de antecedência e a API aceitou (201). Esperado: 422 (mínimo de 2 horas).
+
+Observações:
+- Horário escolhido: 14/12/2026 10:30, antecedência de 1h23.
+
+Requisições à API (método, rota, corpo → código, resposta, tempo):
+1. POST /consultas {"medicoId":"6b1fdbdd50eeb2b05aafeeb0","inicio":"2026-12-14T13:30:00.000Z","tipo":"PRIMEIRA","motivo":"teste"} → 201 {"_id":"6b1fdbde1f7c3ede8a728bf0","paciente":{"_id":"6b1fdbdd50eeb2b05aafeebe","nome":"Carlos Eduardo Lima","cpf":"123.457.817-42","dataNascimento":"1978-11-02T15:00:00.000Z","telefone":"(83) 99901-1002","convenio":"Particular","alergias":""},"medico":{"_id":"6b1fdbdd50eeb2b05aafeeb0","nome":"Dra. H… (80 ms)
