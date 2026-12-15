@@ -1,0 +1,92 @@
+name: MedAgenda - Execucao E2E Tiago (37 Casos)
+
+on:
+  workflow_dispatch:
+    inputs:
+      forcar_dia_util:
+        description: "Forcar execucao de CT-045 a CT-053 mesmo em fim de semana"
+        required: false
+        default: true
+        type: boolean
+
+env:
+  TZ: America/Sao_Paulo
+  MONGO_URL_API: mongodb://127.0.0.1:27017/medagenda_tiago_ci
+  MONGO_URL: mongodb://127.0.0.1:27017
+  MONGO_DB: medagenda_tiago_ci
+  PORT: 3000
+  API_URL: http://127.0.0.1:3000/api
+  WEB_URL: http://127.0.0.1:8080
+  BASE_URL: http://127.0.0.1:8080
+
+permissions:
+  contents: read
+
+jobs:
+  e2e-tiago:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    services:
+      mongodb:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --eval 'db.runCommand({ ping: 1 })'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - name: 1. Checkout do repositorio
+        uses: actions/checkout@v4
+
+      - name: 2. Configurar Node.js 20 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 3. Instalar dependencias (API, Web, Automacao e Playwright)
+        run: bash scripts/01_instalar_linux.sh
+
+      - name: 4. Popular banco isolado (medagenda_tiago_ci) com seed original
+        working-directory: medagenda/api
+        env:
+          MONGO_URL: ${{ env.MONGO_URL_API }}
+          TZ: America/Sao_Paulo
+        run: npm run seed
+
+      - name: 5. Subir API (3000) e Frontend Vite (8080) e validar saude
+        run: bash scripts/02_subir_medagenda_linux.sh
+
+      - name: 6. Executar os 37 casos de teste de Tiago
+        id: testes
+        continue-on-error: true
+        env:
+          FORCAR_DIA_UTIL: ${{ github.event.inputs.forcar_dia_util }}
+          RODAR_EXPLORATORIOS: "false"
+        run: bash scripts/03_executar_testes_linux.sh
+
+      - name: 7. Gerar relatorios HTML, Markdown, confirmacao de defeitos e metadados
+        if: always()
+        run: node scripts/04_gerar_relatorio_html_md.mjs
+
+      - name: 8. Publicar artefatos completos (mesmo em caso de falhas)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: medagenda-tiago-evidencias-run-${{ github.run_number }}
+          retention-days: 30
+          path: |
+            automacao/resultados/**
+            evidencias/**
+            logs/**
+            01_PARA_EQUIPE_E_GITHUB/**
+            03_ANALISE_ESTATICA_E_LOGS_MODULARES/**
+
+      - name: 9. Registrar status final do workflow
+        if: always()
+        run: |
+          echo "Status da execucao dos testes: ${{ steps.testes.outcome }}"
+          echo "Confira todos os prints, PDFs, CSV, JSON, HTML e Markdown nos artefatos anexados."

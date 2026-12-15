@@ -1,0 +1,93 @@
+name: MedAgenda - Sessao Exploratoria SE-02 e Apoio Manual (Tiago)
+
+on:
+  workflow_dispatch:
+    inputs:
+      banco_isolado:
+        description: "Nome da base MongoDB isolada para a SE-02"
+        required: false
+        default: "medagenda_se02_ci"
+        type: string
+
+env:
+  TZ: America/Sao_Paulo
+  MONGO_URL_API: mongodb://127.0.0.1:27017/${{ github.event.inputs.banco_isolado || 'medagenda_se02_ci' }}
+  MONGO_URL: mongodb://127.0.0.1:27017
+  MONGO_DB: ${{ github.event.inputs.banco_isolado || 'medagenda_se02_ci' }}
+  PORT: 3000
+  API_URL: http://127.0.0.1:3000/api
+  WEB_URL: http://127.0.0.1:8080
+  BASE_URL: http://127.0.0.1:8080
+
+permissions:
+  contents: read
+
+jobs:
+  se02-relatorios-pdfs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    services:
+      mongodb:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --eval 'db.runCommand({ ping: 1 })'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - name: 1. Checkout do repositorio
+        uses: actions/checkout@v4
+
+      - name: 2. Configurar Node.js 20 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 3. Instalar dependencias (reaproveita scripts/01_instalar_linux.sh)
+        run: bash scripts/01_instalar_linux.sh
+
+      - name: 4. Popular banco isolado com dados ficticios originais
+        working-directory: medagenda/api
+        env:
+          MONGO_URL: ${{ env.MONGO_URL_API }}
+          TZ: America/Sao_Paulo
+        run: npm run seed
+
+      - name: 5. Iniciar API (3000) e Frontend (8080) e validar saude
+        run: bash scripts/02_subir_medagenda_linux.sh
+
+      - name: 6. Executar automacao da SE-02 + apoios CT-092, CT-093 e CT-097
+        id: se02
+        continue-on-error: true
+        run: bash scripts/05_executar_se02_linux.sh
+
+      - name: 7. Gerar relatorios HTML, Markdown, defeitos e checklist manual
+        if: always()
+        run: node scripts/06_gerar_relatorio_se02.mjs
+
+      - name: 7b. Registrar metadados mesmo se a preparacao falhar
+        if: always()
+        run: |
+          mkdir -p logs
+          printf 'Commit: %s\\nRun: %s\\nData: %s\\nStatus automacao: %s\\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" "$(TZ=America/Sao_Paulo date --iso-8601=seconds)" "${{ steps.se02.outcome }}" > logs/status-se02.txt
+          node --version >> logs/status-se02.txt 2>&1 || true
+      - name: 8. Publicar artefato ZIP com prints, PDFs, logs e relatorios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: medagenda-tiago-se02-evidencias-run-${{ github.run_number }}
+          retention-days: 30
+          path: |
+            automacao/resultados-se02/**
+            logs/**
+
+      - name: 9. Resumo no log do workflow
+        if: always()
+        run: |
+          echo "Status da automacao SE-02: ${{ steps.se02.outcome }}"
+          echo "Lembrete: a execucao automatizada nao substitui a exploracao humana complementar de 60 minutos."
+          if [[ "${{ steps.se02.outcome }}" != "success" ]]; then exit 1; fi

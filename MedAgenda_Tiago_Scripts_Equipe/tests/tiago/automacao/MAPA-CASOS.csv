@@ -1,0 +1,38 @@
+﻿ID na divisão;Título;Requisito;Método
+CT-045;Confirmar consulta;RN11/RF07;Automação com verificação de evidência
+CT-046;Iniciar no dia;RN11/RF08;Automação com verificação de evidência
+CT-047;Finalizar com diagnóstico;RN11/RF08/RN15;Automação com verificação de evidência
+CT-048;Recusar finalização sem diagnóstico;RN11/RF08;Automação com verificação de evidência
+CT-049;Recusar cancelar realizada;RN11;Automação com verificação de evidência
+CT-050;Recusar confirmar cancelada;RN11;Automação com verificação de evidência
+CT-051;Recusar iniciar em outra data;RN11;Automação com verificação de evidência
+CT-052;Recusar falta antecipada;RN11/RF07;Automação com verificação de evidência
+CT-053;Registrar falta após horário;RN11/RF07/RN16;Automação com verificação de evidência
+CT-066;Avisar paciente e médico;RN15/RF11;Automação com verificação de evidência
+CT-067;Marcar todas como lidas;RN15/RF11;Automação com verificação de evidência
+CT-068;Lembrete único e ativo;RF12/RN15;Automação com verificação de evidência
+CT-069;Período inclusivo;RN16/RF15;Automação com verificação de evidência
+CT-070;Taxas de faltas e cancelamento;RN16;Automação com verificação de evidência
+CT-071;Relatório próprio do médico;RF15/Permissões;Automação com verificação de evidência
+CT-072;Receita, atendimentos, ticket e PDF;RN17/RF15/RN19;Automação com verificação de evidência
+CT-073;Recusar período > 1 ano;RN17;Automação com verificação de evidência
+CT-074;Urgência em maiúsculas;RN18/RF13;Automação com verificação de evidência
+CT-075;Não indicar medicamento;RN18;Automação com verificação de evidência
+CT-076;Próxima consulta ativa;RN18/RF13;Automação com verificação de evidência
+CT-077;Horário de Brasília;RN19;Automação com verificação de evidência
+CT-086;Atualizar perfil;RF14/Permissões;Automação com verificação de evidência
+CT-087;Painel do médico;RF10;Automação com verificação de evidência
+CT-092;Acessibilidade login;RNF04;Híbrido / revisão manual
+CT-093;Acessibilidade fluxos;RNF04;Híbrido / revisão manual
+CT-094;Firefox 390 px e Chrome;RNF05;Híbrido / revisão manual
+CT-095;Duplo clique;RNF06;Automação com verificação de evidência
+CT-096;Concorrência;RNF06/RN07;Automação com verificação de evidência
+CT-097;Mensagens de erro;RNF07;Híbrido / revisão manual
+CT-098;Urgência sem acento;RN18;Automação com verificação de evidência
+CT-099;Variações de urgência;RN18;Automação com verificação de evidência
+CT-100;Ignorar cancelada;RN18;Automação com verificação de evidência
+CT-101;Não diagnosticar;RN18;Automação com verificação de evidência
+CT-102;Ticket sem atendimentos;RN17;Automação com verificação de evidência
+CT-103;Datas no PDF;RN19/RN16;Automação com verificação de evidência
+CT-104;Quebras de receita;RN17;Automação com verificação de evidência
+CT-105;Privacidade PDF;RN14/RNF02;Automação com verificação de evidência
