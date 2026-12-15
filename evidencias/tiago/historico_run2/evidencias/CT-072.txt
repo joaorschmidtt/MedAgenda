@@ -1,0 +1,18 @@
+
+
+Clínica MedAgenda
+Rua das Acácias, 120 · Centro · (83) 3333-0000
+Relatório financeiro
+Período: 17/02/2026 a 18/02/2026
+Receita total: R$ 750,00
+Atendimentos: 3
+Ticket médio: R$ 250,00
+Por médico
+MédicoAtendimentosReceita
+TIAGO-MXNV88HC-m12R$ 400,00
+TIAGO-MXNV88HC-m21R$ 350,00
+Por convênio
+ConvênioAtendimentosReceita
+Particular2R$ 400,00
+Plano Saúde Vida1R$ 350,00
+Gerado em 14/12/2026, 19:50 · Documento de uso interno

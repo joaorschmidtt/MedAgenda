@@ -1,0 +1,7 @@
+Data/Hora (America/Sao_Paulo): 14/12/2026, 19:51:08
+SO: Linux 7.0.0-1018-aws (x64)
+Node.js: v20.20.2
+Commit SHA: ebaaba49d1f8e4719fb5ce5eca131d76b4275fa6
+Banco isolado: medagenda_tiago_ci
+Web URL: http://127.0.0.1:8080
+API URL: http://127.0.0.1:3000/api

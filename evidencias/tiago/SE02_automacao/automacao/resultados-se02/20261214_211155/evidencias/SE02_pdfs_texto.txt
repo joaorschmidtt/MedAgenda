@@ -1,0 +1,127 @@
+=== PDF CONSULTAS ===
+
+
+Clínica MedAgenda
+Rua das Acácias, 120 · Centro · (83) 3333-0000
+Relatório de consultas
+Período: 14/11/2026 a 14/12/2026
+Emitido por: Administrador do Sistema
+Resumo
+TotalAgend.Confirm.Em atend.Realiz.Cancel.Faltas% faltas% cancel.
+8400054151517,9%17,9%
+Por médico
+MédicoTotalRealizadasFaltas
+Dra. Helena Costa40258
+Dra. Marina Duarte26185
+Dr. Ricardo Alves18112
+Consultas do período
+Data/horaPacienteMédicoTipoSituação
+16/11 14:30Luíza Martins CostaDra. Helena CostaPrimeiraFaltou
+16/11 17:00Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+16/11 18:00José Antônio PereiraDra. Helena CostaPrimeiraRealizada
+17/11 11:40Carlos Eduardo LimaDr. Ricardo AlvesPrimeiraFaltou
+17/11 16:20Luíza Martins CostaDr. Ricardo AlvesPrimeiraRealizada
+17/11 20:30Roberto FariasDra. Helena CostaPrimeiraRealizada
+18/11 14:30José Antônio PereiraDra. Helena CostaPrimeiraFaltou
+18/11 17:20Helena Vitória RamosDra. Marina DuartePrimeiraRealizada
+18/11 19:30José Antônio PereiraDra. Helena CostaPrimeiraRealizada
+18/11 19:40Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+19/11 11:00Roberto FariasDr. Ricardo AlvesPrimeiraRealizada
+19/11 12:00Carlos Eduardo LimaDra. Helena CostaPrimeiraCancelada
+19/11 13:40Carlos Eduardo LimaDr. Ricardo AlvesPrimeiraCancelada
+19/11 15:00Luíza Martins CostaDr. Ricardo AlvesPrimeiraRealizada
+20/11 16:20Helena Vitória RamosDra. Marina DuartePrimeiraRealizada
+20/11 17:00José Antônio PereiraDra. Helena CostaPrimeiraRealizada
+20/11 18:30Fernanda Rocha AlvesDra. Helena CostaPrimeiraFaltou
+20/11 19:20Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+23/11 16:40Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+23/11 18:00Thiago BarbosaDra. Helena CostaPrimeiraCancelada
+
+23/11 19:00Thiago BarbosaDra. Helena CostaPrimeiraCancelada
+23/11 19:40Helena Vitória RamosDra. Marina DuartePrimeiraRealizada
+23/11 20:00Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+23/11 20:30Patrícia GomesDra. Helena CostaPrimeiraRealizada
+24/11 11:00Thiago BarbosaDr. Ricardo AlvesPrimeiraFaltou
+24/11 13:30Fernanda Rocha AlvesDra. Helena CostaPrimeiraFaltou
+24/11 14:20José Antônio PereiraDr. Ricardo AlvesPrimeiraRealizada
+24/11 14:30Ana Beatriz SouzaDra. Helena CostaPrimeiraRealizada
+24/11 19:00Thiago BarbosaDra. Helena CostaPrimeiraFaltou
+25/11 16:00Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+25/11 17:00Luíza Martins CostaDra. Helena CostaPrimeiraRealizada
+25/11 18:40Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+26/11 11:40Patrícia GomesDr. Ricardo AlvesPrimeiraRealizada
+26/11 12:20José Antônio PereiraDr. Ricardo AlvesPrimeiraCancelada
+26/11 13:00Fernanda Rocha AlvesDra. Helena CostaPrimeiraRealizada
+26/11 16:20Ana Beatriz SouzaDr. Ricardo AlvesPrimeiraRealizada
+26/11 18:00Carlos Eduardo LimaDra. Helena CostaPrimeiraCancelada
+26/11 20:30Thiago BarbosaDra. Helena CostaPrimeiraRealizada
+27/11 18:30Roberto FariasDra. Helena CostaPrimeiraRealizada
+27/11 19:20Helena Vitória RamosDra. Marina DuartePrimeiraFaltou
+27/11 20:00Roberto FariasDra. Helena CostaPrimeiraRealizada
+30/11 18:00Miguel Duarte NevesDra. Marina DuartePrimeiraCancelada
+30/11 19:00Carlos Eduardo LimaDra. Helena CostaPrimeiraRealizada
+01/12 11:30José Antônio PereiraDra. Helena CostaPrimeiraRealizada
+01/12 11:40José Antônio PereiraDr. Ricardo AlvesPrimeiraRealizada
+01/12 13:30Ana Beatriz SouzaDra. Helena CostaPrimeiraCancelada
+01/12 13:40Carlos Eduardo LimaDr. Ricardo AlvesPrimeiraCancelada
+01/12 14:00Ana Beatriz SouzaDra. Helena CostaPrimeiraRealizada
+02/12 14:00Luíza Martins CostaDra. Helena CostaPrimeiraRealizada
+02/12 17:00Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+02/12 18:00Helena Vitória RamosDra. Marina DuartePrimeiraRealizada
+02/12 18:30Carlos Eduardo LimaDra. Helena CostaPrimeiraRealizada
+02/12 20:40Helena Vitória RamosDra. Marina DuartePrimeiraCancelada
+03/12 12:20Carlos Eduardo LimaDr. Ricardo AlvesPrimeiraRealizada
+03/12 14:30Carlos Eduardo LimaDra. Helena CostaPrimeiraRealizada
+03/12 16:20Luíza Martins CostaDr. Ricardo AlvesPrimeiraRealizada
+03/12 17:00Thiago BarbosaDr. Ricardo AlvesPrimeiraCancelada
+03/12 20:00Thiago BarbosaDra. Helena CostaPrimeiraRealizada
+
+04/12 12:00Ana Beatriz SouzaDra. Helena CostaPrimeiraRealizada
+04/12 17:20Helena Vitória RamosDra. Marina DuartePrimeiraFaltou
+04/12 18:00José Antônio PereiraDra. Helena CostaPrimeiraRealizada
+07/12 13:00Thiago BarbosaDra. Helena CostaPrimeiraRealizada
+07/12 18:00Patrícia GomesDra. Helena CostaPrimeiraFaltou
+07/12 19:00Miguel Duarte NevesDra. Marina DuartePrimeiraFaltou
+07/12 20:00Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+07/12 20:40Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+08/12 14:30Fernanda Rocha AlvesDra. Helena CostaPrimeiraRealizada
+08/12 16:20José Antônio PereiraDr. Ricardo AlvesPrimeiraCancelada
+08/12 17:40Roberto FariasDr. Ricardo AlvesPrimeiraRealizada
+08/12 19:00Carlos Eduardo LimaDra. Helena CostaPrimeiraFaltou
+09/12 17:00Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+09/12 17:20Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+09/12 17:30Patrícia GomesDra. Helena CostaPrimeiraFaltou
+09/12 18:00Helena Vitória RamosDra. Marina DuartePrimeiraFaltou
+09/12 18:40Helena Vitória RamosDra. Marina DuartePrimeiraCancelada
+10/12 15:00Fernanda Rocha AlvesDr. Ricardo AlvesPrimeiraRealizada
+10/12 18:00Thiago BarbosaDra. Helena CostaPrimeiraRealizada
+10/12 19:00Ana Beatriz SouzaDra. Helena CostaPrimeiraRealizada
+11/12 14:30Roberto FariasDra. Helena CostaPrimeiraRealizada
+11/12 16:00Helena Vitória RamosDra. Marina DuartePrimeiraRealizada
+11/12 17:00Roberto FariasDra. Helena CostaPrimeiraCancelada
+11/12 17:00Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada
+11/12 18:30José Antônio PereiraDra. Helena CostaPrimeiraCancelada
+11/12 19:20Helena Vitória RamosDra. Marina DuartePrimeiraFaltou
+Gerado em 14/12/2026, 21:12 · Clínica MedAgenda
+
+=== PDF FINANCEIRO ===
+
+
+Clínica MedAgenda
+Rua das Acácias, 120 · Centro · (83) 3333-0000
+Relatório financeiro
+Período: 14/11/2026 a 14/12/2026
+Receita total: R$ 17.250,00
+Atendimentos: 69
+Ticket médio: R$ 250,00
+Por médico
+MédicoAtendimentosReceita
+Dra. Helena Costa32R$ 6.400,00
+Dr. Ricardo Alves16R$ 5.600,00
+Dra. Marina Duarte21R$ 5.250,00
+Por convênio
+ConvênioAtendimentosReceita
+Particular27R$ 6.750,00
+Plano Saúde Vida23R$ 5.600,00
+Bem Estar Saúde19R$ 4.900,00
+Gerado em 14/12/2026, 21:12 · Documento de uso interno

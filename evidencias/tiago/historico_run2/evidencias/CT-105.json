@@ -1,0 +1,231 @@
+[
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.045Z",
+    "kind": "fixture",
+    "id": "6b2072db4395d33c5bb27bae",
+    "status": "REALIZADA",
+    "inicio": "2026-12-12T13:00:00.000Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.046Z",
+    "kind": "fixture",
+    "id": "6b2072db4395d33c5bb27baf",
+    "status": "REALIZADA",
+    "inicio": "2026-12-12T14:00:00.000Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p2"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas/6b2072db4395d33c5bb27bae",
+    "http": 200,
+    "resposta": {
+      "motivoCancelamento": "",
+      "_id": "6b2072db4395d33c5bb27bae",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-12T13:00:00.000Z",
+      "fim": "2026-12-12T13:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "REALIZADA",
+      "motivo": "TIAGO-MXNV88HC-CT-105-48",
+      "valor": 200,
+      "convenio": "Particular",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "lembreteEnviado": true,
+      "prontuario": {
+        "diagnostico": "Teste",
+        "prescricao": [
+          {
+            "medicamento": "Item fictício",
+            "posologia": "Teste"
+          }
+        ],
+        "atestadoDias": 1
+      },
+      "createdAt": "2026-12-14T22:51:07.043Z",
+      "updatedAt": "2026-12-14T22:51:07.043Z"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas/6b2072db4395d33c5bb27bae",
+    "http": 200,
+    "resposta": {
+      "motivoCancelamento": "",
+      "_id": "6b2072db4395d33c5bb27bae",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-12T13:00:00.000Z",
+      "fim": "2026-12-12T13:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "REALIZADA",
+      "motivo": "TIAGO-MXNV88HC-CT-105-48",
+      "valor": 200,
+      "convenio": "Particular",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "lembreteEnviado": true,
+      "prontuario": {
+        "diagnostico": "Teste",
+        "prescricao": [
+          {
+            "medicamento": "Item fictício",
+            "posologia": "Teste"
+          }
+        ],
+        "atestadoDias": 1
+      },
+      "createdAt": "2026-12-14T22:51:07.043Z",
+      "updatedAt": "2026-12-14T22:51:07.043Z"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.873Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-105.png"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.887Z",
+    "kind": "API",
+    "role": "p1",
+    "method": "GET",
+    "route": "/consultas/6b2072db4395d33c5bb27bae/comprovante.pdf",
+    "status": 200,
+    "resposta": "Arquivo 2190 bytes"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.892Z",
+    "kind": "pdf",
+    "arquivo": "evidencias/CT-105-comprovante.pdf",
+    "texto": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nComprovante de agendamento\nPaciente: TIAGO-MXNV88HC-p1\nCPF: 111.444.777-35\nData da consulta: 12/12/2026, 10:00\nMédico: TIAGO-MXNV88HC-m1 (Clínica Geral)\nTipo: Primeira consulta\nSituação: REALIZADA\nConvênio: Particular\nValor: R$ 200,00\nDocumento emitido eletronicamente em 14/12/2026, 19:51 · Código 6b2072db4395d33c5bb27bae"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.897Z",
+    "kind": "API",
+    "role": "p1",
+    "method": "GET",
+    "route": "/consultas/6b2072db4395d33c5bb27baf/comprovante.pdf",
+    "status": 403,
+    "resposta": {
+      "erro": "Consulta de outro paciente ou médico"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.908Z",
+    "kind": "API",
+    "role": "p1",
+    "method": "GET",
+    "route": "/consultas/6b2072db4395d33c5bb27bae/receita.pdf",
+    "status": 200,
+    "resposta": "Arquivo 2118 bytes"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.913Z",
+    "kind": "pdf",
+    "arquivo": "evidencias/CT-105-receita.pdf",
+    "texto": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nReceituário\nPaciente: TIAGO-MXNV88HC-p1\nCPF: 111.444.777-35\nData da consulta: 12/12/2026, 10:00\n1. Item fictício\nTeste\nTIAGO-MXNV88HC-m1\nCRM/PB 10234 · Clínica Geral\nDocumento emitido eletronicamente em 14/12/2026, 19:51 · Código 6b2072db4395d33c5bb27bae"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.920Z",
+    "kind": "API",
+    "role": "p1",
+    "method": "GET",
+    "route": "/consultas/6b2072db4395d33c5bb27baf/receita.pdf",
+    "status": 403,
+    "resposta": {
+      "erro": "Consulta de outro paciente ou médico"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.934Z",
+    "kind": "API",
+    "role": "p1",
+    "method": "GET",
+    "route": "/consultas/6b2072db4395d33c5bb27bae/atestado.pdf",
+    "status": 200,
+    "resposta": "Arquivo 2250 bytes"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.936Z",
+    "kind": "pdf",
+    "arquivo": "evidencias/CT-105-atestado.pdf",
+    "texto": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nAtestado médico\nPaciente: TIAGO-MXNV88HC-p1\nCPF: 111.444.777-35\nData da consulta: 12/12/2026, 10:00\nAtesto, para os devidos fins, que TIAGO-MXNV88HC-p1 esteve sob meus cuidados nesta \ndata e necessita de 1 dia(s) de afastamento de suas atividades a partir de 12/12/2026,.\nTIAGO-MXNV88HC-m1\nCRM/PB 10234 · Clínica Geral\nDocumento emitido eletronicamente em 14/12/2026, 19:51 · Código 6b2072db4395d33c5bb27bae"
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:07.940Z",
+    "kind": "API",
+    "role": "p1",
+    "method": "GET",
+    "route": "/consultas/6b2072db4395d33c5bb27baf/atestado.pdf",
+    "status": 403,
+    "resposta": {
+      "erro": "Consulta de outro paciente ou médico"
+    }
+  }
+]

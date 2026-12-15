@@ -1,0 +1,37 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:45.121Z",
+    "kind": "axe",
+    "violacoes": []
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:45.275Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-092.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:45.287Z",
+    "kind": "teclado",
+    "focus": [
+      "email",
+      "senha",
+      "Entrar"
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:45.288Z",
+    "kind": "erro",
+    "tipo": "Error",
+    "mensagem": "Verificações automáticas passaram; confirmar manualmente foco visível, contraste e uso completo para WCAG AA."
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:45.441Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-092-fim-1.png"
+  }
+]

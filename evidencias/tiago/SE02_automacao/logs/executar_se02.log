@@ -1,0 +1,20 @@
+[Bloqueado (revisão manual complementar)] CT-092 - Acessibilidade da tela de login (axe-core complementar): axe-core encontrou 0 violação(ões). Revisão manual ainda obrigatória (contraste/leitor de tela).
+[Bloqueado (revisão manual complementar)] CT-097 - Localização e apresentação das mensagens de erro (login inválido): Mensagem exibida: "E-mail ou senha inválidos" (avaliação visual complementar recomendada).
+[Passou] SE02-01 - Acessar o sistema como administrador: HTTP 200 (ADMIN)
+[Passou] SE02-02 - Abrir o painel de relatórios: Aba Consultas e filtros #r-ini, #r-fim, #r-med visíveis
+[Falhou] SE02-03 / SE02-04 / SE02-06 - Relatório geral de consultas, filtro por período inclusivo e total: API retornou 84; tela: 84; esperado: 90
+[Passou] SE02-05 / SE02-17 - Filtro combinado (período + médico: Dr. Ricardo Alves): API retornou 18; tela: 18
+[Falhou] SE02-07 - Conferir realizadas, canceladas e faltas: API/Tela: Realizadas=54, Canceladas=15, Faltas=15
+[Falhou] SE02-08 - Verificar cálculo da taxa de faltas (RN16: faltas / (realizadas + faltas)): API faltas 17.86%; cancelamentos 17.86%; tela 17,9% / 17,9%
+[Falhou] SE02-09 / SE02-10 - Relatório financeiro e conferência de faturamento (RN17: apenas REALIZADA): API/Tela: Receita R$ 17250.00, 69 atendimentos, ticket R$ 250.00
+[Passou] SE02-11 - Comportamento em período sem consultas (ticket médio sem NaN): Receita=0, atendimentos=0, ticketMedio=0
+[Passou] SE02-12 / SE02-19 - Datas iniciais posteriores às finais e comportamento da interface diante de erros: HTTP 400 | Mensagem na tela: "A data final deve ser igual ou posterior à inicial"
+[Falhou] SE02-13 - Período superior a 1 ano (366 dias: 01/01/2025 a 02/01/2026): HTTP 200
+[Passou] SE02-14 - Exportação dos PDFs originais: 3 páginas de consultas; 1 financeiras
+[Inconclusivo (revisão visual)] SE02-15 - Comparação PDF financeiro com tela (verificação textual parcial): Valores da tela R$ 17.250,00 / 69 / R$ 250,00: encontrados no texto = true. Conferir associação aos rótulos e totais de consultas manualmente.
+[Falhou] SE02-16 - Data e hora no PDF de consultas (RN19): 84 de 84 datas esperadas não localizadas no texto do PDF
+[Inconclusivo (revisão manual)] SE02-18 - Legibilidade visual dos PDFs: Extração de texto realizada; inspeção visual ainda não executada
+[Inconclusivo (revisão tela/PDF)] CT-104 - Conferência das quebras financeiras (API): Médico 17250; convênio 17250; receita API 17250; receita esperada 14550
+[Bloqueado (revisão manual complementar)] CT-093 - Navegação por teclado em Relatórios (complementar): Tab #1 -> r-ini; Tab #2 -> r-ini. Revisão humana integral nos fluxos de agendamento, notificações e assistente obrigatória.
+[Inconclusivo (exploração humana pendente)] SE02-20 - Investigação adicional automatizada (limites da automação vs exploração humana): Verificações automáticas concluídas. Exploração livre de PDFs em leitor visual e cenários ad-hoc permanecem com o testador.
+SE-02 encerrada em 10s. Saida em: /home/runner/work/medagenda-tiago-testes/medagenda-tiago-testes/automacao/resultados-se02/20261214_211155

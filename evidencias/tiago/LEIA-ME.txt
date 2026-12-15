@@ -1,0 +1,3 @@
+MEDAGENDA — CONTRIBUIÇÃO INDIVIDUAL DE TIAGO
+
+Entregar os documentos consolidados; histórico Run 2 preservado e artefatos SE-02 separados. Os nomes das capturas manuais são os originais do envio, sem inferência de duração a partir deles. Resultados manuais sem print são relatos do testador. Pendências: CT-093 parcial, duração humana, conferência de PDFs manuais, retestes e issues com equipe. A terceira automação não foi executada.

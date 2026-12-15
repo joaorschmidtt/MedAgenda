@@ -1,0 +1,3764 @@
+{
+  "periodoPadrao": {
+    "iniStr": "2026-11-14",
+    "fimStr": "2026-12-14",
+    "esperado": {
+      "total": 90,
+      "porStatus": {
+        "AGENDADA": 0,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 60,
+        "CANCELADA": 15,
+        "FALTOU": 15
+      },
+      "taxaFaltas": 20,
+      "taxaCancelamento": 16.666666666666664
+    },
+    "api": {
+      "periodo": {
+        "inicio": "2026-11-14",
+        "fim": "2026-12-14"
+      },
+      "total": 84,
+      "porStatus": {
+        "AGENDADA": 0,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 54,
+        "CANCELADA": 15,
+        "FALTOU": 15
+      },
+      "taxaFaltas": 0.17857142857142858,
+      "taxaCancelamento": 0.17857142857142858,
+      "porMedico": [
+        {
+          "medico": "Dra. Helena Costa",
+          "total": 40,
+          "realizadas": 25,
+          "faltas": 8
+        },
+        {
+          "medico": "Dra. Marina Duarte",
+          "total": 26,
+          "realizadas": 18,
+          "faltas": 5
+        },
+        {
+          "medico": "Dr. Ricardo Alves",
+          "total": 18,
+          "realizadas": 11,
+          "faltas": 2
+        }
+      ],
+      "consultas": [
+        {
+          "_id": "6b2085c87b486d260c9b60e8",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-16T14:30:00.000Z",
+          "fim": "2026-11-16T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ea",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-16T17:00:00.000Z",
+          "fim": "2026-11-16T17:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60e9",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-16T18:00:00.000Z",
+          "fim": "2026-11-16T18:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ec",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-17T11:40:00.000Z",
+          "fim": "2026-11-17T12:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ed",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-17T16:20:00.000Z",
+          "fim": "2026-11-17T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60eb",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-17T20:30:00.000Z",
+          "fim": "2026-11-17T21:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ee",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-18T14:30:00.000Z",
+          "fim": "2026-11-18T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f1",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-18T17:20:00.000Z",
+          "fim": "2026-11-18T17:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ef",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-18T19:30:00.000Z",
+          "fim": "2026-11-18T20:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f0",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-18T19:40:00.000Z",
+          "fim": "2026-11-18T20:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b613b",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-19T11:00:00.000Z",
+          "fim": "2026-11-19T11:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "Controle de pressão",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.514Z",
+          "updatedAt": "2026-12-15T00:11:52.514Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f2",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-19T12:00:00.000Z",
+          "fim": "2026-11-19T12:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f4",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-19T13:40:00.000Z",
+          "fim": "2026-11-19T14:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f3",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-19T15:00:00.000Z",
+          "fim": "2026-11-19T15:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f8",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-20T16:20:00.000Z",
+          "fim": "2026-11-20T16:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f5",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-20T17:00:00.000Z",
+          "fim": "2026-11-20T17:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f6",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6074",
+            "nome": "Fernanda Rocha Alves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-20T18:30:00.000Z",
+          "fim": "2026-11-20T19:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f7",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-20T19:20:00.000Z",
+          "fim": "2026-11-20T19:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60fe",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-23T16:40:00.000Z",
+          "fim": "2026-11-23T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f9",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-23T18:00:00.000Z",
+          "fim": "2026-11-23T18:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60fa",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-23T19:00:00.000Z",
+          "fim": "2026-11-23T19:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60fc",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-23T19:40:00.000Z",
+          "fim": "2026-11-23T20:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60fd",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-23T20:00:00.000Z",
+          "fim": "2026-11-23T20:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60fb",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6080",
+            "nome": "Patrícia Gomes"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-23T20:30:00.000Z",
+          "fim": "2026-11-23T21:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6101",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-24T11:00:00.000Z",
+          "fim": "2026-11-24T11:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b613a",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6074",
+            "nome": "Fernanda Rocha Alves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-24T13:30:00.000Z",
+          "fim": "2026-11-24T14:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.514Z",
+          "updatedAt": "2026-12-15T00:11:52.514Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6102",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-24T14:20:00.000Z",
+          "fim": "2026-11-24T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ff",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b606c",
+            "nome": "Ana Beatriz Souza"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-24T14:30:00.000Z",
+          "fim": "2026-11-24T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6100",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-24T19:00:00.000Z",
+          "fim": "2026-11-24T19:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6104",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-25T16:00:00.000Z",
+          "fim": "2026-11-25T16:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6103",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-25T17:00:00.000Z",
+          "fim": "2026-11-25T17:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6105",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-25T18:40:00.000Z",
+          "fim": "2026-11-25T19:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610b",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6080",
+            "nome": "Patrícia Gomes"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-26T11:40:00.000Z",
+          "fim": "2026-11-26T12:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610a",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-26T12:20:00.000Z",
+          "fim": "2026-11-26T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6106",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6074",
+            "nome": "Fernanda Rocha Alves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-26T13:00:00.000Z",
+          "fim": "2026-11-26T13:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6109",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b606c",
+            "nome": "Ana Beatriz Souza"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-26T16:20:00.000Z",
+          "fim": "2026-11-26T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6108",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-26T18:00:00.000Z",
+          "fim": "2026-11-26T18:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6107",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-26T20:30:00.000Z",
+          "fim": "2026-11-26T21:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610c",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-27T18:30:00.000Z",
+          "fim": "2026-11-27T19:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610e",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-27T19:20:00.000Z",
+          "fim": "2026-11-27T19:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610d",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-27T20:00:00.000Z",
+          "fim": "2026-11-27T20:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6110",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-11-30T18:00:00.000Z",
+          "fim": "2026-11-30T18:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610f",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-30T19:00:00.000Z",
+          "fim": "2026-11-30T19:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6111",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-01T11:30:00.000Z",
+          "fim": "2026-12-01T12:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6114",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-01T11:40:00.000Z",
+          "fim": "2026-12-01T12:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6113",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b606c",
+            "nome": "Ana Beatriz Souza"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-01T13:30:00.000Z",
+          "fim": "2026-12-01T14:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6115",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-01T13:40:00.000Z",
+          "fim": "2026-12-01T14:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6112",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b606c",
+            "nome": "Ana Beatriz Souza"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-01T14:00:00.000Z",
+          "fim": "2026-12-01T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6116",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-02T14:00:00.000Z",
+          "fim": "2026-12-02T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611a",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-02T17:00:00.000Z",
+          "fim": "2026-12-02T17:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6118",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-02T18:00:00.000Z",
+          "fim": "2026-12-02T18:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6117",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-02T18:30:00.000Z",
+          "fim": "2026-12-02T19:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6119",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-02T20:40:00.000Z",
+          "fim": "2026-12-02T21:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611f",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-03T12:20:00.000Z",
+          "fim": "2026-12-03T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611b",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-03T14:30:00.000Z",
+          "fim": "2026-12-03T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611e",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-03T16:20:00.000Z",
+          "fim": "2026-12-03T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611d",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-03T17:00:00.000Z",
+          "fim": "2026-12-03T17:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611c",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-03T20:00:00.000Z",
+          "fim": "2026-12-03T20:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6138",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b606c",
+            "nome": "Ana Beatriz Souza"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-04T12:00:00.000Z",
+          "fim": "2026-12-04T12:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "Dor de cabeça frequente",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.514Z",
+          "updatedAt": "2026-12-15T00:11:52.514Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6121",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-04T17:20:00.000Z",
+          "fim": "2026-12-04T17:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6120",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-04T18:00:00.000Z",
+          "fim": "2026-12-04T18:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6123",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-07T13:00:00.000Z",
+          "fim": "2026-12-07T13:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6122",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6080",
+            "nome": "Patrícia Gomes"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-07T18:00:00.000Z",
+          "fim": "2026-12-07T18:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6126",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-07T19:00:00.000Z",
+          "fim": "2026-12-07T19:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6125",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-07T20:00:00.000Z",
+          "fim": "2026-12-07T20:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6124",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-07T20:40:00.000Z",
+          "fim": "2026-12-07T21:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6127",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6074",
+            "nome": "Fernanda Rocha Alves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-08T14:30:00.000Z",
+          "fim": "2026-12-08T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6129",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-08T16:20:00.000Z",
+          "fim": "2026-12-08T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612a",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-08T17:40:00.000Z",
+          "fim": "2026-12-08T18:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6128",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-08T19:00:00.000Z",
+          "fim": "2026-12-08T19:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6139",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-09T17:00:00.000Z",
+          "fim": "2026-12-09T17:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "Febre há 2 dias",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.514Z",
+          "updatedAt": "2026-12-15T00:11:52.514Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612e",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-09T17:20:00.000Z",
+          "fim": "2026-12-09T17:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612b",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6080",
+            "nome": "Patrícia Gomes"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-09T17:30:00.000Z",
+          "fim": "2026-12-09T18:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612d",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-09T18:00:00.000Z",
+          "fim": "2026-12-09T18:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612c",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-09T18:40:00.000Z",
+          "fim": "2026-12-09T19:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6131",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6074",
+            "nome": "Fernanda Rocha Alves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-10T15:00:00.000Z",
+          "fim": "2026-12-10T15:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612f",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-10T18:00:00.000Z",
+          "fim": "2026-12-10T18:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6130",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b606c",
+            "nome": "Ana Beatriz Souza"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-10T19:00:00.000Z",
+          "fim": "2026-12-10T19:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6132",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T14:30:00.000Z",
+          "fim": "2026-12-11T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6137",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-11T16:00:00.000Z",
+          "fim": "2026-12-11T16:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.514Z",
+          "updatedAt": "2026-12-15T00:11:52.514Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6134",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T17:00:00.000Z",
+          "fim": "2026-12-11T17:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6136",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607c",
+            "nome": "Miguel Duarte Neves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-11T17:00:00.000Z",
+          "fim": "2026-12-11T17:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6133",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6062",
+            "nome": "Dra. Helena Costa",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T18:30:00.000Z",
+          "fim": "2026-12-11T19:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6135",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6084",
+            "nome": "Helena Vitória Ramos"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6066",
+            "nome": "Dra. Marina Duarte",
+            "especialidade": "Pediatria"
+          },
+          "inicio": "2026-12-11T19:20:00.000Z",
+          "fim": "2026-12-11T19:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 250,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        }
+      ]
+    },
+    "registrosMongo": [
+      {
+        "_id": "6b2085c87b486d260c9b60e8",
+        "paciente": "6b2085c87b486d260c9b6078",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-16T14:30:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60e9",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-16T18:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60ea",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-16T17:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60eb",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-17T20:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60ec",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-17T11:40:00.000Z",
+        "status": "FALTOU",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60ed",
+        "paciente": "6b2085c87b486d260c9b6078",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-17T16:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60ee",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-18T14:30:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60ef",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-18T19:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f0",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-18T19:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f1",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-18T17:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f2",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-19T12:00:00.000Z",
+        "status": "CANCELADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f3",
+        "paciente": "6b2085c87b486d260c9b6078",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-19T15:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f4",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-19T13:40:00.000Z",
+        "status": "CANCELADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f5",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-20T17:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f6",
+        "paciente": "6b2085c87b486d260c9b6074",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-20T18:30:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f7",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-20T19:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f8",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-20T16:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60f9",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-23T18:00:00.000Z",
+        "status": "CANCELADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60fa",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-23T19:00:00.000Z",
+        "status": "CANCELADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60fb",
+        "paciente": "6b2085c87b486d260c9b6080",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-23T20:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60fc",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-23T19:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60fd",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-23T20:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60fe",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-23T16:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b60ff",
+        "paciente": "6b2085c87b486d260c9b606c",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-24T14:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6100",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-24T19:00:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6101",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-24T11:00:00.000Z",
+        "status": "FALTOU",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6102",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-24T14:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6103",
+        "paciente": "6b2085c87b486d260c9b6078",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-25T17:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6104",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-25T16:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6105",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-25T18:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6106",
+        "paciente": "6b2085c87b486d260c9b6074",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-26T13:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6107",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-26T20:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6108",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-26T18:00:00.000Z",
+        "status": "CANCELADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6109",
+        "paciente": "6b2085c87b486d260c9b606c",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-26T16:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b610a",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-26T12:20:00.000Z",
+        "status": "CANCELADA",
+        "valor": 350,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b610b",
+        "paciente": "6b2085c87b486d260c9b6080",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-26T11:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b610c",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-27T18:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b610d",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-27T20:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b610e",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-27T19:20:00.000Z",
+        "status": "FALTOU",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b610f",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-30T19:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6110",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-11-30T18:00:00.000Z",
+        "status": "CANCELADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6111",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-01T11:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6112",
+        "paciente": "6b2085c87b486d260c9b606c",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-01T14:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6113",
+        "paciente": "6b2085c87b486d260c9b606c",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-01T13:30:00.000Z",
+        "status": "CANCELADA",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6114",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-01T11:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6115",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-01T13:40:00.000Z",
+        "status": "CANCELADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6116",
+        "paciente": "6b2085c87b486d260c9b6078",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-02T14:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6117",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-02T18:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6118",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-02T18:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6119",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-02T20:40:00.000Z",
+        "status": "CANCELADA",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b611a",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-02T17:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b611b",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-03T14:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b611c",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-03T20:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b611d",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-03T17:00:00.000Z",
+        "status": "CANCELADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b611e",
+        "paciente": "6b2085c87b486d260c9b6078",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-03T16:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b611f",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-03T12:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6120",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-04T18:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6121",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-04T17:20:00.000Z",
+        "status": "FALTOU",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6122",
+        "paciente": "6b2085c87b486d260c9b6080",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-07T18:00:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6123",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-07T13:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6124",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-07T20:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6125",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-07T20:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6126",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-07T19:00:00.000Z",
+        "status": "FALTOU",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6127",
+        "paciente": "6b2085c87b486d260c9b6074",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-08T14:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6128",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-08T19:00:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6129",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-08T16:20:00.000Z",
+        "status": "CANCELADA",
+        "valor": 350,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b612a",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-08T17:40:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b612b",
+        "paciente": "6b2085c87b486d260c9b6080",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-09T17:30:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b612c",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-09T18:40:00.000Z",
+        "status": "CANCELADA",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b612d",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-09T18:00:00.000Z",
+        "status": "FALTOU",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b612e",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-09T17:20:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b612f",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-10T18:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6130",
+        "paciente": "6b2085c87b486d260c9b606c",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-10T19:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6131",
+        "paciente": "6b2085c87b486d260c9b6074",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-12-10T15:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6132",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-11T14:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6133",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-11T18:30:00.000Z",
+        "status": "CANCELADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6134",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-11T17:00:00.000Z",
+        "status": "CANCELADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6135",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-11T19:20:00.000Z",
+        "status": "FALTOU",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6136",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-11T17:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6137",
+        "paciente": "6b2085c87b486d260c9b6084",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-11T16:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6138",
+        "paciente": "6b2085c87b486d260c9b606c",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-04T12:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6139",
+        "paciente": "6b2085c87b486d260c9b607c",
+        "medico": "6b2085c87b486d260c9b6066",
+        "inicio": "2026-12-09T17:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 250,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b613a",
+        "paciente": "6b2085c87b486d260c9b6074",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-11-24T13:30:00.000Z",
+        "status": "FALTOU",
+        "valor": 200,
+        "convenio": "Plano Saúde Vida"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b613b",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6064",
+        "inicio": "2026-11-19T11:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 350,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b613c",
+        "paciente": "6b2085c87b486d260c9b6080",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-14T11:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b613d",
+        "paciente": "6b2085c87b486d260c9b6082",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-14T12:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b613e",
+        "paciente": "6b2085c87b486d260c9b6078",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-14T14:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b613f",
+        "paciente": "6b2085c87b486d260c9b6086",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-14T17:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Bem Estar Saúde"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6140",
+        "paciente": "6b2085c87b486d260c9b6070",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-14T19:00:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      },
+      {
+        "_id": "6b2085c87b486d260c9b6141",
+        "paciente": "6b2085c87b486d260c9b607e",
+        "medico": "6b2085c87b486d260c9b6062",
+        "inicio": "2026-12-14T20:30:00.000Z",
+        "status": "REALIZADA",
+        "valor": 200,
+        "convenio": "Particular"
+      }
+    ],
+    "tela": {
+      "Consultas": "84",
+      "Realizadas": "54",
+      "Taxa de faltas": "17,9%",
+      "Cancelamentos": "17,9%"
+    }
+  },
+  "medico": {
+    "id": "6b2085c87b486d260c9b6064",
+    "nome": "Dr. Ricardo Alves",
+    "esperado": {
+      "total": 18,
+      "porStatus": {
+        "AGENDADA": 0,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 11,
+        "CANCELADA": 5,
+        "FALTOU": 2
+      },
+      "taxaFaltas": 15.384615384615385,
+      "taxaCancelamento": 27.77777777777778,
+      "receita": 3850,
+      "atendimentos": 11,
+      "ticketMedio": 350,
+      "lista": [
+        {
+          "_id": "6b2085c87b486d260c9b60ec",
+          "paciente": "6b2085c87b486d260c9b6070",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-17T11:40:00.000Z",
+          "status": "FALTOU",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ed",
+          "paciente": "6b2085c87b486d260c9b6078",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-17T16:20:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f3",
+          "paciente": "6b2085c87b486d260c9b6078",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-19T15:00:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f4",
+          "paciente": "6b2085c87b486d260c9b6070",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-19T13:40:00.000Z",
+          "status": "CANCELADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6101",
+          "paciente": "6b2085c87b486d260c9b6082",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-24T11:00:00.000Z",
+          "status": "FALTOU",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6102",
+          "paciente": "6b2085c87b486d260c9b6086",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-24T14:20:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6109",
+          "paciente": "6b2085c87b486d260c9b606c",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-26T16:20:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610a",
+          "paciente": "6b2085c87b486d260c9b6086",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-26T12:20:00.000Z",
+          "status": "CANCELADA",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610b",
+          "paciente": "6b2085c87b486d260c9b6080",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-26T11:40:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6114",
+          "paciente": "6b2085c87b486d260c9b6086",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-01T11:40:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6115",
+          "paciente": "6b2085c87b486d260c9b6070",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-01T13:40:00.000Z",
+          "status": "CANCELADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611d",
+          "paciente": "6b2085c87b486d260c9b6082",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-03T17:00:00.000Z",
+          "status": "CANCELADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611e",
+          "paciente": "6b2085c87b486d260c9b6078",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-03T16:20:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611f",
+          "paciente": "6b2085c87b486d260c9b6070",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-03T12:20:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6129",
+          "paciente": "6b2085c87b486d260c9b6086",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-08T16:20:00.000Z",
+          "status": "CANCELADA",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612a",
+          "paciente": "6b2085c87b486d260c9b607e",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-08T17:40:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Particular"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6131",
+          "paciente": "6b2085c87b486d260c9b6074",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-12-10T15:00:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b613b",
+          "paciente": "6b2085c87b486d260c9b607e",
+          "medico": "6b2085c87b486d260c9b6064",
+          "inicio": "2026-11-19T11:00:00.000Z",
+          "status": "REALIZADA",
+          "valor": 350,
+          "convenio": "Particular"
+        }
+      ]
+    },
+    "api": {
+      "periodo": {
+        "inicio": "2026-11-14",
+        "fim": "2026-12-14"
+      },
+      "total": 18,
+      "porStatus": {
+        "AGENDADA": 0,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 11,
+        "CANCELADA": 5,
+        "FALTOU": 2
+      },
+      "taxaFaltas": 0.1111111111111111,
+      "taxaCancelamento": 0.2777777777777778,
+      "porMedico": [
+        {
+          "medico": "Dr. Ricardo Alves",
+          "total": 18,
+          "realizadas": 11,
+          "faltas": 2
+        }
+      ],
+      "consultas": [
+        {
+          "_id": "6b2085c87b486d260c9b60ec",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-17T11:40:00.000Z",
+          "fim": "2026-11-17T12:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60ed",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-17T16:20:00.000Z",
+          "fim": "2026-11-17T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b613b",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-19T11:00:00.000Z",
+          "fim": "2026-11-19T11:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "Controle de pressão",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.514Z",
+          "updatedAt": "2026-12-15T00:11:52.514Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f4",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-19T13:40:00.000Z",
+          "fim": "2026-11-19T14:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b60f3",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-19T15:00:00.000Z",
+          "fim": "2026-11-19T15:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.509Z",
+          "updatedAt": "2026-12-15T00:11:52.509Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6101",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-24T11:00:00.000Z",
+          "fim": "2026-11-24T11:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6102",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-24T14:20:00.000Z",
+          "fim": "2026-11-24T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.510Z",
+          "updatedAt": "2026-12-15T00:11:52.510Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610b",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6080",
+            "nome": "Patrícia Gomes"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-26T11:40:00.000Z",
+          "fim": "2026-11-26T12:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b610a",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-26T12:20:00.000Z",
+          "fim": "2026-11-26T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6109",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b606c",
+            "nome": "Ana Beatriz Souza"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-26T16:20:00.000Z",
+          "fim": "2026-11-26T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6114",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-01T11:40:00.000Z",
+          "fim": "2026-12-01T12:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6115",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-01T13:40:00.000Z",
+          "fim": "2026-12-01T14:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.511Z",
+          "updatedAt": "2026-12-15T00:11:52.511Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611f",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6070",
+            "nome": "Carlos Eduardo Lima"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-03T12:20:00.000Z",
+          "fim": "2026-12-03T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611e",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6078",
+            "nome": "Luíza Martins Costa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-03T16:20:00.000Z",
+          "fim": "2026-12-03T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b611d",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6082",
+            "nome": "Thiago Barbosa"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-03T17:00:00.000Z",
+          "fim": "2026-12-03T17:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.512Z",
+          "updatedAt": "2026-12-15T00:11:52.512Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6129",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6086",
+            "nome": "José Antônio Pereira"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-08T16:20:00.000Z",
+          "fim": "2026-12-08T17:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "canceladaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b612a",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b607e",
+            "nome": "Roberto Farias"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-08T17:40:00.000Z",
+          "fim": "2026-12-08T18:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Particular",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        },
+        {
+          "_id": "6b2085c87b486d260c9b6131",
+          "paciente": {
+            "_id": "6b2085c87b486d260c9b6074",
+            "nome": "Fernanda Rocha Alves"
+          },
+          "medico": {
+            "_id": "6b2085c87b486d260c9b6064",
+            "nome": "Dr. Ricardo Alves",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-10T15:00:00.000Z",
+          "fim": "2026-12-10T15:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b2085c87b486d260c9b6068",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-15T00:11:52.513Z",
+          "updatedAt": "2026-12-15T00:11:52.513Z"
+        }
+      ]
+    },
+    "tela": {
+      "Consultas": "18",
+      "Realizadas": "11",
+      "Taxa de faltas": "11,1%",
+      "Cancelamentos": "27,8%"
+    }
+  },
+  "financeiro": {
+    "esperado": {
+      "receita": 14550,
+      "atendimentos": 60,
+      "ticketMedio": 242.5
+    },
+    "api": {
+      "periodo": {
+        "inicio": "2026-11-14",
+        "fim": "2026-12-14"
+      },
+      "receita": 17250,
+      "atendimentos": 69,
+      "ticketMedio": 250,
+      "porMedico": [
+        {
+          "medico": "Dra. Helena Costa",
+          "atendimentos": 32,
+          "receita": 6400
+        },
+        {
+          "medico": "Dr. Ricardo Alves",
+          "atendimentos": 16,
+          "receita": 5600
+        },
+        {
+          "medico": "Dra. Marina Duarte",
+          "atendimentos": 21,
+          "receita": 5250
+        }
+      ],
+      "porConvenio": [
+        {
+          "convenio": "Particular",
+          "atendimentos": 27,
+          "receita": 6750
+        },
+        {
+          "convenio": "Plano Saúde Vida",
+          "atendimentos": 23,
+          "receita": 5600
+        },
+        {
+          "convenio": "Bem Estar Saúde",
+          "atendimentos": 19,
+          "receita": 4900
+        }
+      ]
+    },
+    "tela": {
+      "Receita": "R$ 17.250,00",
+      "Atendimentos": "69",
+      "Ticket médio": "R$ 250,00"
+    }
+  },
+  "datasPDF": {
+    "amostra": [
+      {
+        "id": "6b2085c87b486d260c9b60e8",
+        "esperado": "16/11/2026 11:30"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60ea",
+        "esperado": "16/11/2026 14:00"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60e9",
+        "esperado": "16/11/2026 15:00"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60ec",
+        "esperado": "17/11/2026 08:40"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60ed",
+        "esperado": "17/11/2026 13:20"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60eb",
+        "esperado": "17/11/2026 17:30"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60ee",
+        "esperado": "18/11/2026 11:30"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60f1",
+        "esperado": "18/11/2026 14:20"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60ef",
+        "esperado": "18/11/2026 16:30"
+      },
+      {
+        "id": "6b2085c87b486d260c9b60f0",
+        "esperado": "18/11/2026 16:40"
+      }
+    ],
+    "faltantes": 84,
+    "total": 84
+  }
+}

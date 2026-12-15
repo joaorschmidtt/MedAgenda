@@ -1,0 +1,9 @@
+Sessao: SE-02 (Automação de Apoio + Verificações Complementares)
+Inicio (America/Sao_Paulo): 14/12/2026, 21:11:55
+Fim (America/Sao_Paulo): 14/12/2026, 21:12:05
+Duracao automatizada: 10s
+Geracao do relatorio: 14/12/2026, 21:12:05
+SO Runner: Linux 7.0.0-1020-azure (x64)
+Node.js: v20.20.2
+Commit SHA: 86ffe7f9bf776657c4c8495cc5f6cebcecad38c9
+Banco isolado: medagenda_se02_ci

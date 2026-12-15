@@ -1,0 +1,454 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:34.669Z",
+    "kind": "fixture",
+    "id": "6b2072ba4395d33c5bb27b94",
+    "status": "REALIZADA",
+    "inicio": "2026-02-17T13:00:00.000Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:34.670Z",
+    "kind": "fixture",
+    "id": "6b2072ba4395d33c5bb27b95",
+    "status": "FALTOU",
+    "inicio": "2026-02-17T14:00:00.000Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:34.671Z",
+    "kind": "fixture",
+    "id": "6b2072ba4395d33c5bb27b96",
+    "status": "AGENDADA",
+    "inicio": "2026-02-17T15:00:00.000Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:34.672Z",
+    "kind": "fixture",
+    "id": "6b2072ba4395d33c5bb27b97",
+    "status": "CANCELADA",
+    "inicio": "2026-02-17T16:00:00.000Z",
+    "valor": 350,
+    "medico": "TIAGO-MXNV88HC-m2",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:34.672Z",
+    "kind": "fixture",
+    "id": "6b2072ba4395d33c5bb27b98",
+    "status": "REALIZADA",
+    "inicio": "2026-02-18T13:00:00.000Z",
+    "valor": 350,
+    "medico": "TIAGO-MXNV88HC-m2",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/relatorios/consultas?inicio=2026-12-01&fim=2026-12-14",
+    "http": 200,
+    "resposta": {
+      "periodo": {
+        "inicio": "2026-12-01",
+        "fim": "2026-12-14"
+      },
+      "total": 0,
+      "porStatus": {
+        "AGENDADA": 0,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 0,
+        "CANCELADA": 0,
+        "FALTOU": 0
+      },
+      "taxaFaltas": 0,
+      "taxaCancelamento": 0,
+      "porMedico": [],
+      "consultas": []
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/relatorios/consultas?inicio=2026-12-01&fim=2026-12-14",
+    "http": 200,
+    "resposta": {
+      "periodo": {
+        "inicio": "2026-12-01",
+        "fim": "2026-12-14"
+      },
+      "total": 0,
+      "porStatus": {
+        "AGENDADA": 0,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 0,
+        "CANCELADA": 0,
+        "FALTOU": 0
+      },
+      "taxaFaltas": 0,
+      "taxaCancelamento": 0,
+      "porMedico": [],
+      "consultas": []
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/relatorios/consultas?inicio=2026-02-17&fim=2026-02-18",
+    "http": 200,
+    "resposta": {
+      "periodo": {
+        "inicio": "2026-02-17",
+        "fim": "2026-02-18"
+      },
+      "total": 3,
+      "porStatus": {
+        "AGENDADA": 1,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 1,
+        "CANCELADA": 0,
+        "FALTOU": 1
+      },
+      "taxaFaltas": 0.3333333333333333,
+      "taxaCancelamento": 0,
+      "porMedico": [
+        {
+          "medico": "TIAGO-MXNV88HC-m1",
+          "total": 3,
+          "realizadas": 1,
+          "faltas": 1
+        }
+      ],
+      "consultas": [
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b94",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T13:00:00.000Z",
+          "fim": "2026-02-17T13:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "TIAGO-MXNV88HC-CT-071-22",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.668Z",
+          "updatedAt": "2026-12-14T22:50:34.668Z"
+        },
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b95",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T14:00:00.000Z",
+          "fim": "2026-02-17T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "TIAGO-MXNV88HC-CT-071-23",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.669Z",
+          "updatedAt": "2026-12-14T22:50:34.669Z"
+        },
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b96",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T15:00:00.000Z",
+          "fim": "2026-02-17T15:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "AGENDADA",
+          "motivo": "TIAGO-MXNV88HC-CT-071-24",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.670Z",
+          "updatedAt": "2026-12-14T22:50:34.670Z"
+        }
+      ]
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:35.449Z",
+    "kind": "UI relatório",
+    "http": 200,
+    "resposta": {
+      "periodo": {
+        "inicio": "2026-02-17",
+        "fim": "2026-02-18"
+      },
+      "total": 3,
+      "porStatus": {
+        "AGENDADA": 1,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 1,
+        "CANCELADA": 0,
+        "FALTOU": 1
+      },
+      "taxaFaltas": 0.3333333333333333,
+      "taxaCancelamento": 0,
+      "porMedico": [
+        {
+          "medico": "TIAGO-MXNV88HC-m1",
+          "total": 3,
+          "realizadas": 1,
+          "faltas": 1
+        }
+      ],
+      "consultas": [
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b94",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T13:00:00.000Z",
+          "fim": "2026-02-17T13:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "TIAGO-MXNV88HC-CT-071-22",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.668Z",
+          "updatedAt": "2026-12-14T22:50:34.668Z"
+        },
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b95",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T14:00:00.000Z",
+          "fim": "2026-02-17T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "TIAGO-MXNV88HC-CT-071-23",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.669Z",
+          "updatedAt": "2026-12-14T22:50:34.669Z"
+        },
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b96",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T15:00:00.000Z",
+          "fim": "2026-02-17T15:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "AGENDADA",
+          "motivo": "TIAGO-MXNV88HC-CT-071-24",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.670Z",
+          "updatedAt": "2026-12-14T22:50:34.670Z"
+        }
+      ]
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:35.921Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-071.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:35.932Z",
+    "kind": "API",
+    "role": "m1",
+    "method": "GET",
+    "route": "/relatorios/consultas?inicio=2026-02-17&fim=2026-02-18&medicoId=6b2072994395d33c5bb27b6e",
+    "status": 200,
+    "resposta": {
+      "periodo": {
+        "inicio": "2026-02-17",
+        "fim": "2026-02-18"
+      },
+      "total": 3,
+      "porStatus": {
+        "AGENDADA": 1,
+        "CONFIRMADA": 0,
+        "EM_ATENDIMENTO": 0,
+        "REALIZADA": 1,
+        "CANCELADA": 0,
+        "FALTOU": 1
+      },
+      "taxaFaltas": 0.3333333333333333,
+      "taxaCancelamento": 0,
+      "porMedico": [
+        {
+          "medico": "TIAGO-MXNV88HC-m1",
+          "total": 3,
+          "realizadas": 1,
+          "faltas": 1
+        }
+      ],
+      "consultas": [
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b94",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T13:00:00.000Z",
+          "fim": "2026-02-17T13:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "TIAGO-MXNV88HC-CT-071-22",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.668Z",
+          "updatedAt": "2026-12-14T22:50:34.668Z"
+        },
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b95",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T14:00:00.000Z",
+          "fim": "2026-02-17T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "TIAGO-MXNV88HC-CT-071-23",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.669Z",
+          "updatedAt": "2026-12-14T22:50:34.669Z"
+        },
+        {
+          "motivoCancelamento": "",
+          "_id": "6b2072ba4395d33c5bb27b96",
+          "paciente": {
+            "_id": "6b2072994395d33c5bb27b70",
+            "nome": "TIAGO-MXNV88HC-p1"
+          },
+          "medico": {
+            "_id": "6b2072994395d33c5bb27b6d",
+            "nome": "TIAGO-MXNV88HC-m1",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-02-17T15:00:00.000Z",
+          "fim": "2026-02-17T15:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "AGENDADA",
+          "motivo": "TIAGO-MXNV88HC-CT-071-24",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b2072966de2ba1e3b7f15d5",
+          "lembreteEnviado": true,
+          "createdAt": "2026-12-14T22:50:34.670Z",
+          "updatedAt": "2026-12-14T22:50:34.670Z"
+        }
+      ]
+    }
+  }
+]

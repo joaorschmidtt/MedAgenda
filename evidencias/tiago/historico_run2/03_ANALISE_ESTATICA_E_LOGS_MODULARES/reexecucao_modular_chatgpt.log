@@ -1,0 +1,34 @@
+=== VERIFICACAO MODULAR REAL: api/src/services/assistente.js ===
+Data/hora de execucao (TZ=America/Sao_Paulo): 2026-12-14T22:06:29.165Z
+
+[CT-074 (Urgencia em maiusculas)]
+Entrada: "ESTOU COM DOR NO PEITO"
+Saida real: "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência."
+
+[CT-098 (Urgencia sem acento)]
+Entrada: "estou tendo uma convulsao agora"
+Saida real: "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência."
+
+[CT-099a (Flexao desmaiei)]
+Entrada: "desmaiei em casa agora pouco"
+Saida real: "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios."
+
+[CT-099b (Flexao sangrando)]
+Entrada: "estou sangrando muito"
+Saida real: "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios."
+
+[CT-075 (Pedido de medicamento)]
+Entrada: "Qual remedio posso tomar para febre?"
+Saida real: "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência."
+
+[CT-101 (Pedido de diagnostico)]
+Entrada: "Estou com tosse e febre, o que eu tenho?"
+Saida real: "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência."
+
+[CT-076 (Proxima consulta entre 2 ativas: amanha vs +15d)]
+Entrada: "Qual a minha proxima consulta?"
+Saida real: "Sua próxima consulta é em 29/12/2026, 19:06, com Dr. Carlos (Ortopedia). Status: confirmada."
+
+[CT-100 (Ignorar consulta CANCELADA de amanha e retornar AGENDADA +15d)]
+Entrada: "Qual a minha proxima consulta?"
+Saida real: "Sua próxima consulta é em 29/12/2026, 19:06, com Dr. Carlos (Ortopedia). Status: agendada."

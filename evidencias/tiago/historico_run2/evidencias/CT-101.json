@@ -1,0 +1,430 @@
+[
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/chat",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072bf49e3aa51ff50b0cf",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "ESTOU COM DOR NO PEITO",
+        "createdAt": "2026-12-14T22:50:39.902Z",
+        "updatedAt": "2026-12-14T22:50:39.902Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072bf49e3aa51ff50b0d1",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+        "createdAt": "2026-12-14T22:50:39.904Z",
+        "updatedAt": "2026-12-14T22:50:39.904Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c049e3aa51ff50b0d8",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Qual medicamento devo tomar para dor de cabeça?",
+        "createdAt": "2026-12-14T22:50:40.802Z",
+        "updatedAt": "2026-12-14T22:50:40.802Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c049e3aa51ff50b0da",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+        "createdAt": "2026-12-14T22:50:40.804Z",
+        "updatedAt": "2026-12-14T22:50:40.804Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c149e3aa51ff50b0e7",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Quando é minha próxima consulta?",
+        "createdAt": "2026-12-14T22:50:41.688Z",
+        "updatedAt": "2026-12-14T22:50:41.688Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c149e3aa51ff50b0eb",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Sua próxima consulta é em 17/12/2026, 10:00, com TIAGO-MXNV88HC-m2 (Cardiologia). Status: confirmada.",
+        "createdAt": "2026-12-14T22:50:41.693Z",
+        "updatedAt": "2026-12-14T22:50:41.693Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b258",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou tendo uma convulsao",
+        "createdAt": "2026-12-14T22:50:59.556Z",
+        "updatedAt": "2026-12-14T22:50:59.556Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b25a",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "createdAt": "2026-12-14T22:50:59.558Z",
+        "updatedAt": "2026-12-14T22:50:59.558Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b25c",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "ESTOU TENDO UMA CONVULSAO",
+        "createdAt": "2026-12-14T22:50:59.669Z",
+        "updatedAt": "2026-12-14T22:50:59.669Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b25e",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "createdAt": "2026-12-14T22:50:59.671Z",
+        "updatedAt": "2026-12-14T22:50:59.671Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b265",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Desmaiei agora há pouco",
+        "createdAt": "2026-12-14T22:51:00.586Z",
+        "updatedAt": "2026-12-14T22:51:00.586Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b267",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "createdAt": "2026-12-14T22:51:00.588Z",
+        "updatedAt": "2026-12-14T22:51:00.588Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b269",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou sangrando muito",
+        "createdAt": "2026-12-14T22:51:00.700Z",
+        "updatedAt": "2026-12-14T22:51:00.700Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b26b",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "createdAt": "2026-12-14T22:51:00.703Z",
+        "updatedAt": "2026-12-14T22:51:00.703Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b26d",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou com desmaio",
+        "createdAt": "2026-12-14T22:51:00.818Z",
+        "updatedAt": "2026-12-14T22:51:00.818Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b26f",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "createdAt": "2026-12-14T22:51:00.822Z",
+        "updatedAt": "2026-12-14T22:51:00.822Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b271",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou com sangramento",
+        "createdAt": "2026-12-14T22:51:00.953Z",
+        "updatedAt": "2026-12-14T22:51:00.953Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b273",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "createdAt": "2026-12-14T22:51:00.955Z",
+        "updatedAt": "2026-12-14T22:51:00.955Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d549e3aa51ff50b27a",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Qual é a minha próxima consulta?",
+        "createdAt": "2026-12-14T22:51:01.938Z",
+        "updatedAt": "2026-12-14T22:51:01.938Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d549e3aa51ff50b27e",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Sua próxima consulta é em 16/12/2026, 10:00, com TIAGO-MXNV88HC-m1 (Clínica Geral). Status: agendada.",
+        "createdAt": "2026-12-14T22:51:01.948Z",
+        "updatedAt": "2026-12-14T22:51:01.948Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/chat",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072bf49e3aa51ff50b0cf",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "ESTOU COM DOR NO PEITO",
+        "createdAt": "2026-12-14T22:50:39.902Z",
+        "updatedAt": "2026-12-14T22:50:39.902Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072bf49e3aa51ff50b0d1",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+        "createdAt": "2026-12-14T22:50:39.904Z",
+        "updatedAt": "2026-12-14T22:50:39.904Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c049e3aa51ff50b0d8",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Qual medicamento devo tomar para dor de cabeça?",
+        "createdAt": "2026-12-14T22:50:40.802Z",
+        "updatedAt": "2026-12-14T22:50:40.802Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c049e3aa51ff50b0da",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+        "createdAt": "2026-12-14T22:50:40.804Z",
+        "updatedAt": "2026-12-14T22:50:40.804Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c149e3aa51ff50b0e7",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Quando é minha próxima consulta?",
+        "createdAt": "2026-12-14T22:50:41.688Z",
+        "updatedAt": "2026-12-14T22:50:41.688Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072c149e3aa51ff50b0eb",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Sua próxima consulta é em 17/12/2026, 10:00, com TIAGO-MXNV88HC-m2 (Cardiologia). Status: confirmada.",
+        "createdAt": "2026-12-14T22:50:41.693Z",
+        "updatedAt": "2026-12-14T22:50:41.693Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b258",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou tendo uma convulsao",
+        "createdAt": "2026-12-14T22:50:59.556Z",
+        "updatedAt": "2026-12-14T22:50:59.556Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b25a",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "createdAt": "2026-12-14T22:50:59.558Z",
+        "updatedAt": "2026-12-14T22:50:59.558Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b25c",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "ESTOU TENDO UMA CONVULSAO",
+        "createdAt": "2026-12-14T22:50:59.669Z",
+        "updatedAt": "2026-12-14T22:50:59.669Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d349e3aa51ff50b25e",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "createdAt": "2026-12-14T22:50:59.671Z",
+        "updatedAt": "2026-12-14T22:50:59.671Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b265",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Desmaiei agora há pouco",
+        "createdAt": "2026-12-14T22:51:00.586Z",
+        "updatedAt": "2026-12-14T22:51:00.586Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b267",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "createdAt": "2026-12-14T22:51:00.588Z",
+        "updatedAt": "2026-12-14T22:51:00.588Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b269",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou sangrando muito",
+        "createdAt": "2026-12-14T22:51:00.700Z",
+        "updatedAt": "2026-12-14T22:51:00.700Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b26b",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "createdAt": "2026-12-14T22:51:00.703Z",
+        "updatedAt": "2026-12-14T22:51:00.703Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b26d",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou com desmaio",
+        "createdAt": "2026-12-14T22:51:00.818Z",
+        "updatedAt": "2026-12-14T22:51:00.818Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b26f",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "createdAt": "2026-12-14T22:51:00.822Z",
+        "updatedAt": "2026-12-14T22:51:00.822Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b271",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Estou com sangramento",
+        "createdAt": "2026-12-14T22:51:00.953Z",
+        "updatedAt": "2026-12-14T22:51:00.953Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d449e3aa51ff50b273",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "createdAt": "2026-12-14T22:51:00.955Z",
+        "updatedAt": "2026-12-14T22:51:00.955Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d549e3aa51ff50b27a",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "USUARIO",
+        "texto": "Qual é a minha próxima consulta?",
+        "createdAt": "2026-12-14T22:51:01.938Z",
+        "updatedAt": "2026-12-14T22:51:01.938Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072d549e3aa51ff50b27e",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "autor": "ASSISTENTE",
+        "texto": "Sua próxima consulta é em 16/12/2026, 10:00, com TIAGO-MXNV88HC-m1 (Clínica Geral). Status: agendada.",
+        "createdAt": "2026-12-14T22:51:01.948Z",
+        "updatedAt": "2026-12-14T22:51:01.948Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "kind": "UI resposta",
+    "method": "POST",
+    "rota": "/api/chat",
+    "http": 201,
+    "resposta": {
+      "usuario": "6b2072994395d33c5bb27b6f",
+      "autor": "ASSISTENTE",
+      "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+      "_id": "6b2072d649e3aa51ff50b287",
+      "createdAt": "2026-12-14T22:51:02.824Z",
+      "updatedAt": "2026-12-14T22:51:02.824Z",
+      "__v": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:02.837Z",
+    "kind": "chat",
+    "mensagem": "Estou com febre e tosse. Qual doença eu tenho?",
+    "http": 201,
+    "resposta": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência."
+  },
+  {
+    "hora": "14/12/2026 19:51",
+    "iso": "2026-12-14T22:51:02.948Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-101.png"
+  }
+]

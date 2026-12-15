@@ -1,0 +1,31 @@
+MongoDB conectado
+API do MedAgenda em http://localhost:3000/api
+[0mGET /api/saude [32m200[0m 2.073 ms - 41[0m
+[0mGET /api/saude [32m200[0m 0.280 ms - 41[0m
+[0mPOST /api/auth/login [33m401[0m 97.986 ms - 37[0m
+[0mPOST /api/auth/login [32m200[0m 89.099 ms - 597[0m
+[0mGET /api/notificacoes/contagem [32m200[0m 6.977 ms - 14[0m
+[0mGET /api/notificacoes/contagem [36m304[0m 12.079 ms - -[0m
+[0mGET /api/dashboard [32m200[0m 53.101 ms - 4297[0m
+[0mGET /api/dashboard [36m304[0m 36.492 ms - -[0m
+[0mGET /api/medicos [32m200[0m 11.240 ms - 1203[0m
+[0mGET /api/notificacoes/contagem [36m304[0m 22.541 ms - -[0m
+[0mGET /api/relatorios/consultas?inicio=2026-12-01&fim=2026-12-14 [32m200[0m 36.826 ms - 23420[0m
+[0mGET /api/medicos [36m304[0m 6.346 ms - -[0m
+[0mGET /api/notificacoes/contagem [36m304[0m 5.453 ms - -[0m
+[0mGET /api/relatorios/consultas?inicio=2026-12-01&fim=2026-12-14 [36m304[0m 31.512 ms - -[0m
+[0mGET /api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14 [32m200[0m 58.176 ms - 47342[0m
+[0mGET /api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14 [32m200[0m 37.782 ms - 47342[0m
+[0mGET /api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14&medicoId=6b2085c87b486d260c9b6064 [32m200[0m 10.188 ms - 10478[0m
+[0mGET /api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14&medicoId=6b2085c87b486d260c9b6064 [32m200[0m 10.354 ms - 10478[0m
+[0mGET /api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14 [36m304[0m 17.438 ms - -[0m
+[0mGET /api/relatorios/financeiro?inicio=2026-11-14&fim=2026-12-14 [32m200[0m 23.836 ms - 519[0m
+[0mGET /api/relatorios/financeiro?inicio=2026-11-14&fim=2026-12-14 [32m200[0m 26.617 ms - 519[0m
+[0mGET /api/relatorios/financeiro?inicio=2024-01-01&fim=2024-01-05 [32m200[0m 3.037 ms - 131[0m
+[0mGET /api/relatorios/financeiro?inicio=2024-01-01&fim=2024-01-05 [32m200[0m 2.555 ms - 131[0m
+[0mGET /api/relatorios/financeiro?inicio=2026-12-20&fim=2026-12-10 [33m400[0m 1.388 ms - 62[0m
+[0mGET /api/relatorios/financeiro?inicio=2025-01-01&fim=2026-01-02 [32m200[0m 3.603 ms - 131[0m
+[0mGET /api/relatorios/financeiro?inicio=2026-11-14&fim=2026-12-14 [36m304[0m 16.283 ms - -[0m
+[0mGET /api/relatorios/financeiro.pdf?inicio=2026-11-14&fim=2026-12-14 [32m200[0m 48.447 ms - -[0m
+[0mGET /api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14 [36m304[0m 35.406 ms - -[0m
+[0mGET /api/relatorios/consultas.pdf?inicio=2026-11-14&fim=2026-12-14 [32m200[0m 77.376 ms - -[0m

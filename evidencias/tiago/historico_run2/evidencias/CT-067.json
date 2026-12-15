@@ -1,0 +1,456 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072b54395d33c5bb27b7c",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 0",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7d",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 1",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7e",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 2",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7f",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 3",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b80",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 4",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b81",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 5",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b82",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 6",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b83",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 7",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b84",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 8",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b85",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 9",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b86",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 10",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b87",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 11",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 12
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072b54395d33c5bb27b7c",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 0",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7d",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 1",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7e",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 2",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7f",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 3",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b80",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 4",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b81",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 5",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b82",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 6",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b83",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 7",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b84",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 8",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b85",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 9",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b86",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 10",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b87",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 11",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 12
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:30.244Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-067-antes.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "PATCH",
+    "rota": "/api/notificacoes/lidas",
+    "http": 200,
+    "resposta": {
+      "marcadas": 10
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072b54395d33c5bb27b7c",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 0",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7d",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 1",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7e",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 2",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b7f",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 3",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b80",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 4",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b81",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 5",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b82",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 6",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b83",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 7",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b84",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 8",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b85",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 9",
+        "mensagem": "Teste fictício",
+        "lida": true,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:30.272Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b86",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 10",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      },
+      {
+        "_id": "6b2072b54395d33c5bb27b87",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "INFO",
+        "titulo": "TIAGO-MXNV88HC-Aviso 11",
+        "mensagem": "Teste fictício",
+        "lida": false,
+        "createdAt": "2026-12-14T22:50:29.313Z",
+        "updatedAt": "2026-12-14T22:50:29.313Z"
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:30.673Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-067.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:30.678Z",
+    "kind": "API",
+    "role": "p2",
+    "method": "GET",
+    "route": "/notificacoes/contagem",
+    "status": 200,
+    "resposta": {
+      "naoLidas": 2
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:30.678Z",
+    "kind": "erro",
+    "tipo": "AssertionError",
+    "mensagem": "Não lidas na API: obtido 2, esperado 0\n\n2 !== 0\n"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:30.771Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-067-fim-1.png"
+  }
+]

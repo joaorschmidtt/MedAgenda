@@ -1,0 +1,172 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:21.928Z",
+    "kind": "fixture",
+    "id": "6b2072ad4395d33c5bb27b77",
+    "status": "REALIZADA",
+    "inicio": "2026-12-14T13:00:00.000Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas/6b2072ad4395d33c5bb27b77",
+    "http": 200,
+    "resposta": {
+      "motivoCancelamento": "",
+      "_id": "6b2072ad4395d33c5bb27b77",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-14T13:00:00.000Z",
+      "fim": "2026-12-14T13:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "REALIZADA",
+      "motivo": "TIAGO-MXNV88HC-CT-049-5",
+      "valor": 200,
+      "convenio": "Particular",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "lembreteEnviado": true,
+      "prontuario": null,
+      "createdAt": "2026-12-14T22:50:21.926Z",
+      "updatedAt": "2026-12-14T22:50:21.926Z"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 1
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas/6b2072ad4395d33c5bb27b77",
+    "http": 200,
+    "resposta": {
+      "motivoCancelamento": "",
+      "_id": "6b2072ad4395d33c5bb27b77",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-14T13:00:00.000Z",
+      "fim": "2026-12-14T13:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "REALIZADA",
+      "motivo": "TIAGO-MXNV88HC-CT-049-5",
+      "valor": 200,
+      "convenio": "Particular",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "lembreteEnviado": true,
+      "prontuario": null,
+      "createdAt": "2026-12-14T22:50:21.926Z",
+      "updatedAt": "2026-12-14T22:50:21.926Z"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 1
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:22.737Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-049.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:22.755Z",
+    "kind": "API",
+    "role": "sec",
+    "method": "PATCH",
+    "route": "/consultas/6b2072ad4395d33c5bb27b77/cancelar",
+    "entrada": {
+      "motivo": "Teste"
+    },
+    "status": 200,
+    "resposta": {
+      "motivoCancelamento": "Teste",
+      "_id": "6b2072ad4395d33c5bb27b77",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-14T13:00:00.000Z",
+      "fim": "2026-12-14T13:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "CANCELADA",
+      "motivo": "TIAGO-MXNV88HC-CT-049-5",
+      "valor": 200,
+      "convenio": "Particular",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "lembreteEnviado": true,
+      "prontuario": null,
+      "createdAt": "2026-12-14T22:50:21.926Z",
+      "updatedAt": "2026-12-14T22:50:22.744Z",
+      "canceladaPor": "6b2072966de2ba1e3b7f15d5"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:22.758Z",
+    "kind": "erro",
+    "tipo": "AssertionError",
+    "mensagem": "Estado persistido: obtido \"CANCELADA\", esperado \"REALIZADA\"\n+ actual - expected\n\n+ 'CANCELADA'\n- 'REALIZADA'"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:22.817Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-049-fim-1.png"
+  }
+]

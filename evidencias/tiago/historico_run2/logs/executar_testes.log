@@ -1,0 +1,82 @@
+CT-045 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-046 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-047 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-048 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-049 Falhou Estado persistido: obtido "CANCELADA", esperado "REALIZADA"
++ actual - expected
+
++ 'CANCELADA'
+- 'REALIZADA'
+CT-050 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-051 Falhou Estado persistido: obtido "EM_ATENDIMENTO", esperado "CONFIRMADA"
++ actual - expected
+
++ 'EM_ATENDIMENTO'
+- 'CONFIRMADA'
+CT-052 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-053 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-066 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-067 Falhou Não lidas na API: obtido 2, esperado 0
+
+2 !== 0
+
+CT-068 Falhou Lembretes ativo/cancelado: obtido [1,1], esperado [1,0]
++ actual - expected
+
+  [
+    1,
++   1
+-   0
+  ]
+CT-069 Falhou Total inclusivo: obtido 4, esperado 5
+
+4 !== 5
+
+CT-070 Falhou Taxa de faltas: obtido 0.2, esperado 0.3333333333333333
++ actual - expected
+
++ 0.2
+- 0.3333333333333333
+CT-071 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-072 Falhou Financeiro (somente realizadas, período inclusivo): obtido [750,3,250], esperado [550,2,275]
++ actual - expected
+
+  [
++   750,
++   3,
++   25
+CT-073 Falhou HTTP para 1 ano e 1 dia (366 dias em intervalo sem ano bissexto): obtido 200, esperado 400
+
+200 !== 400
+
+CT-074 Falhou Resposta(s) divergente(s): [{"msg":"ESTOU COM DOR NO PEITO","resp":"Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para i
+CT-075 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-076 Falhou Esperado 16/12/2026 10:00 TIAGO-MXNV88HC-m1, obtido Sua próxima consulta é em 17/12/2026, 10:00, com TIAGO-MXNV88HC-m2 (Cardiologia). Status
+CT-077 Falhou Data/hora 16/12/2026 08:00 não corresponde em todas as fontes
+CT-086 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-087 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-092 Bloqueado Verificações automáticas passaram; confirmar manualmente foco visível, contraste e uso completo para WCAG AA.
+CT-093 Falhou axe encontrou 3 violações nas telas
+CT-094 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-095 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-096 Falhou HTTP simultâneos: obtido [201,201], esperado [201,409]
++ actual - expected
+
+  [
+    201,
++   201
+-   409
+  ]
+CT-097 Bloqueado Mensagem em português confirmada. Revisar visualmente proximidade da ação na captura (critério de usabilidade).
+CT-098 Falhou Resposta(s) divergente(s): [{"msg":"ESTOU TENDO UMA CONVULSAO","resp":"Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, m
+CT-099 Falhou Resposta(s) divergente(s): [{"msg":"Desmaiei agora há pouco","resp":"Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, méd
+CT-100 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-101 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-102 Passou Verificações automatizadas atendidas; consultar evidências.
+CT-103 Falhou PDF não contém todas as datas completas em Brasília
+CT-104 Falhou Receita correta só realizadas: obtido 750, esperado 550
+
+750 !== 550
+
+CT-105 Passou Verificações automatizadas atendidas; consultar evidências.
+Relatórios salvos em: /home/runner/work/medagenda-tiago-testes/medagenda-tiago-testes/automacao/resultados/2026-12-14T22-50-01-583Z

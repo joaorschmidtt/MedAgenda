@@ -1,0 +1,14 @@
+
+
+Clínica MedAgenda
+Rua das Acácias, 120 · Centro · (83) 3333-0000
+Comprovante de agendamento
+Paciente: TIAGO-MXNV88HC-p2
+CPF: 529.982.247-25
+Data da consulta: 16/12/2026, 08:00
+Médico: TIAGO-MXNV88HC-m1 (Clínica Geral)
+Tipo: Primeira consulta
+Situação: AGENDADA
+Convênio: Particular
+Valor: R$ 200,00
+Documento emitido eletronicamente em 14/12/2026, 19:50 · Código 6b2072c149e3aa51ff50b0f3

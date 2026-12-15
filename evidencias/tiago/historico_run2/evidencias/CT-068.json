@@ -1,0 +1,172 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:30.799Z",
+    "kind": "fixture",
+    "id": "6b2072b64395d33c5bb27b88",
+    "status": "AGENDADA",
+    "inicio": "2026-12-15T10:50:30.797Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:30.801Z",
+    "kind": "fixture",
+    "id": "6b2072b64395d33c5bb27b89",
+    "status": "CANCELADA",
+    "inicio": "2026-12-15T11:50:30.799Z",
+    "valor": 200,
+    "medico": "TIAGO-MXNV88HC-m1",
+    "paciente": "TIAGO-MXNV88HC-p1"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:31.039Z",
+    "kind": "scheduler",
+    "status": 0,
+    "stdout": "passagem 1 2\npassagem 2 0\n",
+    "stderr": ""
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:31.044Z",
+    "kind": "API",
+    "role": "p1",
+    "method": "GET",
+    "route": "/notificacoes",
+    "status": 200,
+    "resposta": [
+      {
+        "_id": "6b2072b7251291c7410690da",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "tipo": "LEMBRETE",
+        "titulo": "Lembrete de consulta",
+        "mensagem": "Você tem consulta com TIAGO-MXNV88HC-m1 em 15/12/2026, 08:50.",
+        "lida": false,
+        "consulta": "6b2072b64395d33c5bb27b89",
+        "createdAt": "2026-12-14T22:50:31.028Z",
+        "updatedAt": "2026-12-14T22:50:31.028Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072b7251291c7410690d6",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "tipo": "LEMBRETE",
+        "titulo": "Lembrete de consulta",
+        "mensagem": "Você tem consulta com TIAGO-MXNV88HC-m1 em 15/12/2026, 07:50.",
+        "lida": false,
+        "consulta": "6b2072b64395d33c5bb27b88",
+        "createdAt": "2026-12-14T22:50:31.021Z",
+        "updatedAt": "2026-12-14T22:50:31.021Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072b7251291c7410690da",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "tipo": "LEMBRETE",
+        "titulo": "Lembrete de consulta",
+        "mensagem": "Você tem consulta com TIAGO-MXNV88HC-m1 em 15/12/2026, 08:50.",
+        "lida": false,
+        "consulta": "6b2072b64395d33c5bb27b89",
+        "createdAt": "2026-12-14T22:50:31.028Z",
+        "updatedAt": "2026-12-14T22:50:31.028Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072b7251291c7410690d6",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "tipo": "LEMBRETE",
+        "titulo": "Lembrete de consulta",
+        "mensagem": "Você tem consulta com TIAGO-MXNV88HC-m1 em 15/12/2026, 07:50.",
+        "lida": false,
+        "consulta": "6b2072b64395d33c5bb27b88",
+        "createdAt": "2026-12-14T22:50:31.021Z",
+        "updatedAt": "2026-12-14T22:50:31.021Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 2
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072b7251291c7410690da",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "tipo": "LEMBRETE",
+        "titulo": "Lembrete de consulta",
+        "mensagem": "Você tem consulta com TIAGO-MXNV88HC-m1 em 15/12/2026, 08:50.",
+        "lida": false,
+        "consulta": "6b2072b64395d33c5bb27b89",
+        "createdAt": "2026-12-14T22:50:31.028Z",
+        "updatedAt": "2026-12-14T22:50:31.028Z",
+        "__v": 0
+      },
+      {
+        "_id": "6b2072b7251291c7410690d6",
+        "usuario": "6b2072994395d33c5bb27b6f",
+        "tipo": "LEMBRETE",
+        "titulo": "Lembrete de consulta",
+        "mensagem": "Você tem consulta com TIAGO-MXNV88HC-m1 em 15/12/2026, 07:50.",
+        "lida": false,
+        "consulta": "6b2072b64395d33c5bb27b88",
+        "createdAt": "2026-12-14T22:50:31.021Z",
+        "updatedAt": "2026-12-14T22:50:31.021Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 2
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:31.818Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-068.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:31.819Z",
+    "kind": "erro",
+    "tipo": "AssertionError",
+    "mensagem": "Lembretes ativo/cancelado: obtido [1,1], esperado [1,0]\n+ actual - expected\n\n  [\n    1,\n+   1\n-   0\n  ]"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:31.899Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-068-fim-1.png"
+  }
+]

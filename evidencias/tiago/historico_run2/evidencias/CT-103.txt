@@ -1,0 +1,22 @@
+
+
+Clínica MedAgenda
+Rua das Acácias, 120 · Centro · (83) 3333-0000
+Relatório de consultas
+Período: 17/02/2026 a 19/02/2026
+Emitido por: Administrador do Sistema
+Resumo
+TotalAgend.Confirm.Em atend.Realiz.Cancel.Faltas% faltas% cancel.
+510021120,0%20,0%
+Por médico
+MédicoTotalRealizadasFaltas
+TIAGO-MXNV88HC-m1311
+TIAGO-MXNV88HC-m2210
+Consultas do período
+Data/horaPacienteMédicoTipoSituação
+17/02 13:00TIAGO-MXNV88HC-p1TIAGO-MXNV88HC-m1PrimeiraRealizada
+17/02 14:00TIAGO-MXNV88HC-p1TIAGO-MXNV88HC-m1PrimeiraFaltou
+17/02 15:00TIAGO-MXNV88HC-p1TIAGO-MXNV88HC-m1PrimeiraAgendada
+17/02 16:00TIAGO-MXNV88HC-p1TIAGO-MXNV88HC-m2PrimeiraCancelada
+18/02 13:00TIAGO-MXNV88HC-p1TIAGO-MXNV88HC-m2PrimeiraRealizada
+Gerado em 14/12/2026, 19:51 · Clínica MedAgenda

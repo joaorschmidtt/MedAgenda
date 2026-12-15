@@ -1,0 +1,134 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:57.558Z",
+    "kind": "API",
+    "role": "sec",
+    "method": "GET",
+    "route": "/medicos/6b2072994395d33c5bb27b6d/horarios?data=2026-12-16",
+    "status": 200,
+    "resposta": {
+      "data": "2026-12-16",
+      "duracao": 30,
+      "horarios": [
+        "2026-12-16T11:00:00.000Z",
+        "2026-12-16T11:30:00.000Z",
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-16T12:30:00.000Z",
+        "2026-12-16T13:00:00.000Z",
+        "2026-12-16T13:30:00.000Z",
+        "2026-12-16T14:00:00.000Z",
+        "2026-12-16T14:30:00.000Z",
+        "2026-12-16T17:00:00.000Z",
+        "2026-12-16T17:30:00.000Z",
+        "2026-12-16T18:00:00.000Z",
+        "2026-12-16T18:30:00.000Z",
+        "2026-12-16T19:00:00.000Z",
+        "2026-12-16T19:30:00.000Z",
+        "2026-12-16T20:00:00.000Z",
+        "2026-12-16T20:30:00.000Z"
+      ]
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:57.591Z",
+    "kind": "API",
+    "role": "sec",
+    "method": "POST",
+    "route": "/consultas",
+    "entrada": {
+      "pacienteId": "6b20729a4395d33c5bb27b72",
+      "medicoId": "6b2072994395d33c5bb27b6d",
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "motivo": "TIAGO-MXNV88HC-CT-096"
+    },
+    "status": 201,
+    "resposta": {
+      "_id": "6b2072d149e3aa51ff50b22e",
+      "paciente": {
+        "_id": "6b20729a4395d33c5bb27b72",
+        "nome": "TIAGO-MXNV88HC-p2",
+        "cpf": "529.982.247-25",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "telefone": "(83) 99901-1002",
+        "convenio": "Particular",
+        "alergias": ""
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "fim": "2026-12-16T11:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "AGENDADA",
+      "motivo": "TIAGO-MXNV88HC-CT-096",
+      "valor": 200,
+      "convenio": "Particular",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "motivoCancelamento": "",
+      "prontuario": null,
+      "lembreteEnviado": false,
+      "createdAt": "2026-12-14T22:50:57.569Z",
+      "updatedAt": "2026-12-14T22:50:57.569Z",
+      "__v": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:57.594Z",
+    "kind": "API",
+    "role": "sec",
+    "method": "POST",
+    "route": "/consultas",
+    "entrada": {
+      "pacienteId": "6b2072994395d33c5bb27b70",
+      "medicoId": "6b2072994395d33c5bb27b6d",
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "motivo": "TIAGO-MXNV88HC-CT-096"
+    },
+    "status": 201,
+    "resposta": {
+      "_id": "6b2072d149e3aa51ff50b231",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "fim": "2026-12-16T11:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "AGENDADA",
+      "motivo": "TIAGO-MXNV88HC-CT-096",
+      "valor": 200,
+      "convenio": "Plano Saúde Vida",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "motivoCancelamento": "",
+      "prontuario": null,
+      "lembreteEnviado": false,
+      "createdAt": "2026-12-14T22:50:57.571Z",
+      "updatedAt": "2026-12-14T22:50:57.571Z",
+      "__v": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:57.594Z",
+    "kind": "erro",
+    "tipo": "AssertionError",
+    "mensagem": "HTTP simultâneos: obtido [201,201], esperado [201,409]\n+ actual - expected\n\n  [\n    201,\n+   201\n-   409\n  ]"
+  }
+]

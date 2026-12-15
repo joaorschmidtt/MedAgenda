@@ -1,0 +1,1031 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:55.730Z",
+    "kind": "API",
+    "role": "sec",
+    "method": "GET",
+    "route": "/medicos/6b2072994395d33c5bb27b6d/horarios?data=2026-12-16",
+    "status": 200,
+    "resposta": {
+      "data": "2026-12-16",
+      "duracao": 30,
+      "horarios": [
+        "2026-12-16T11:00:00.000Z",
+        "2026-12-16T11:30:00.000Z",
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-16T12:30:00.000Z",
+        "2026-12-16T13:00:00.000Z",
+        "2026-12-16T13:30:00.000Z",
+        "2026-12-16T14:00:00.000Z",
+        "2026-12-16T14:30:00.000Z",
+        "2026-12-16T17:00:00.000Z",
+        "2026-12-16T17:30:00.000Z",
+        "2026-12-16T18:00:00.000Z",
+        "2026-12-16T18:30:00.000Z",
+        "2026-12-16T19:00:00.000Z",
+        "2026-12-16T19:30:00.000Z",
+        "2026-12-16T20:00:00.000Z",
+        "2026-12-16T20:30:00.000Z"
+      ]
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/medicos",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072966de2ba1e3b7f15d1",
+        "nome": "Dr. Ricardo Alves",
+        "crm": "CRM/PB 20456",
+        "especialidade": "Cardiologia",
+        "valorConsulta": 350,
+        "duracaoConsulta": 40,
+        "agenda": [
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "17:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "17:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15cf",
+        "nome": "Dra. Helena Costa",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral",
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15d3",
+        "nome": "Dra. Marina Duarte",
+        "crm": "CRM/PB 30789",
+        "especialidade": "Pediatria",
+        "valorConsulta": 250,
+        "duracaoConsulta": 20,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "13:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "13:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "13:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral",
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072994395d33c5bb27b6e",
+        "nome": "TIAGO-MXNV88HC-m2",
+        "crm": "CRM/PB 20456",
+        "especialidade": "Cardiologia",
+        "valorConsulta": 350,
+        "duracaoConsulta": 40,
+        "agenda": [
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "17:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "17:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/pacientes?busca=",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072966de2ba1e3b7f15d9",
+        "nome": "Ana Beatriz Souza",
+        "cpf": "123.456.700-88",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1001",
+        "email": "ana.souza@email.dev",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-004512",
+        "alergias": "Dipirona",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.475Z",
+        "updatedAt": "2026-12-14T22:49:58.475Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15dd",
+        "nome": "Carlos Eduardo Lima",
+        "cpf": "123.457.817-42",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1002",
+        "email": "carlos.lima@email.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.479Z",
+        "updatedAt": "2026-12-14T22:49:58.479Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15e1",
+        "nome": "Fernanda Rocha Alves",
+        "cpf": "123.458.934-60",
+        "dataNascimento": "1985-07-21T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1003",
+        "email": "fernanda.rocha@email.dev",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-007733",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.481Z",
+        "updatedAt": "2026-12-14T22:49:58.481Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15f1",
+        "nome": "Helena Vitória Ramos",
+        "cpf": "123.465.636-17",
+        "dataNascimento": "2021-08-01T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1009",
+        "email": "",
+        "convenio": "Bem Estar Saúde",
+        "carteirinha": "BES-90311",
+        "alergias": "",
+        "observacoes": "Responsável: Marcos Ramos (pai)",
+        "createdAt": "2026-12-14T22:49:58.491Z",
+        "updatedAt": "2026-12-14T22:49:58.491Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15f3",
+        "nome": "José Antônio Pereira",
+        "cpf": "123.466.753-34",
+        "dataNascimento": "1948-06-25T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1010",
+        "email": "",
+        "convenio": "Bem Estar Saúde",
+        "carteirinha": "BES-11002",
+        "alergias": "Ácido acetilsalicílico",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.493Z",
+        "updatedAt": "2026-12-14T22:49:58.493Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15e5",
+        "nome": "Luíza Martins Costa",
+        "cpf": "123.460.051-00",
+        "dataNascimento": "1962-01-30T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1004",
+        "email": "luiza.costa@email.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "Penicilina",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.484Z",
+        "updatedAt": "2026-12-14T22:49:58.484Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15e9",
+        "nome": "Miguel Duarte Neves",
+        "cpf": "123.461.168-66",
+        "dataNascimento": "2019-05-09T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1005",
+        "email": "",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-010020",
+        "alergias": "",
+        "observacoes": "Responsável: Carla Neves (mãe)",
+        "createdAt": "2026-12-14T22:49:58.487Z",
+        "updatedAt": "2026-12-14T22:49:58.487Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15ed",
+        "nome": "Patrícia Gomes",
+        "cpf": "123.463.402-35",
+        "dataNascimento": "1993-04-04T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1007",
+        "email": "",
+        "convenio": "Bem Estar Saúde",
+        "carteirinha": "BES-88120",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.489Z",
+        "updatedAt": "2026-12-14T22:49:58.489Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15eb",
+        "nome": "Roberto Farias",
+        "cpf": "123.462.285-83",
+        "dataNascimento": "1955-09-12T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1006",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "Hipertenso, usa losartana",
+        "createdAt": "2026-12-14T22:49:58.488Z",
+        "updatedAt": "2026-12-14T22:49:58.488Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1001",
+        "email": "tiago-mxnv88hc-p1@teste.dev",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-004512",
+        "alergias": "Dipirona",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:50:01.997Z",
+        "updatedAt": "2026-12-14T22:50:01.997Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b20729a4395d33c5bb27b72",
+        "nome": "TIAGO-MXNV88HC-p2",
+        "cpf": "529.982.247-25",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1002",
+        "email": "tiago-mxnv88hc-p2@teste.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:50:02.072Z",
+        "updatedAt": "2026-12-14T22:50:02.072Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15ef",
+        "nome": "Thiago Barbosa",
+        "cpf": "123.464.519-08",
+        "dataNascimento": "2001-12-18T14:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1008",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.490Z",
+        "updatedAt": "2026-12-14T22:49:58.490Z",
+        "__v": 0,
+        "temConta": false
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 1
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 1
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/medicos",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072966de2ba1e3b7f15d1",
+        "nome": "Dr. Ricardo Alves",
+        "crm": "CRM/PB 20456",
+        "especialidade": "Cardiologia",
+        "valorConsulta": 350,
+        "duracaoConsulta": 40,
+        "agenda": [
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "17:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "17:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15cf",
+        "nome": "Dra. Helena Costa",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral",
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15d3",
+        "nome": "Dra. Marina Duarte",
+        "crm": "CRM/PB 30789",
+        "especialidade": "Pediatria",
+        "valorConsulta": 250,
+        "duracaoConsulta": 20,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "13:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "13:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "13:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral",
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      {
+        "_id": "6b2072994395d33c5bb27b6e",
+        "nome": "TIAGO-MXNV88HC-m2",
+        "crm": "CRM/PB 20456",
+        "especialidade": "Cardiologia",
+        "valorConsulta": 350,
+        "duracaoConsulta": 40,
+        "agenda": [
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "17:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "17:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/pacientes?busca=",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072966de2ba1e3b7f15d9",
+        "nome": "Ana Beatriz Souza",
+        "cpf": "123.456.700-88",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1001",
+        "email": "ana.souza@email.dev",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-004512",
+        "alergias": "Dipirona",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.475Z",
+        "updatedAt": "2026-12-14T22:49:58.475Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15dd",
+        "nome": "Carlos Eduardo Lima",
+        "cpf": "123.457.817-42",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1002",
+        "email": "carlos.lima@email.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.479Z",
+        "updatedAt": "2026-12-14T22:49:58.479Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15e1",
+        "nome": "Fernanda Rocha Alves",
+        "cpf": "123.458.934-60",
+        "dataNascimento": "1985-07-21T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1003",
+        "email": "fernanda.rocha@email.dev",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-007733",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.481Z",
+        "updatedAt": "2026-12-14T22:49:58.481Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15f1",
+        "nome": "Helena Vitória Ramos",
+        "cpf": "123.465.636-17",
+        "dataNascimento": "2021-08-01T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1009",
+        "email": "",
+        "convenio": "Bem Estar Saúde",
+        "carteirinha": "BES-90311",
+        "alergias": "",
+        "observacoes": "Responsável: Marcos Ramos (pai)",
+        "createdAt": "2026-12-14T22:49:58.491Z",
+        "updatedAt": "2026-12-14T22:49:58.491Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15f3",
+        "nome": "José Antônio Pereira",
+        "cpf": "123.466.753-34",
+        "dataNascimento": "1948-06-25T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1010",
+        "email": "",
+        "convenio": "Bem Estar Saúde",
+        "carteirinha": "BES-11002",
+        "alergias": "Ácido acetilsalicílico",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.493Z",
+        "updatedAt": "2026-12-14T22:49:58.493Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15e5",
+        "nome": "Luíza Martins Costa",
+        "cpf": "123.460.051-00",
+        "dataNascimento": "1962-01-30T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1004",
+        "email": "luiza.costa@email.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "Penicilina",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.484Z",
+        "updatedAt": "2026-12-14T22:49:58.484Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15e9",
+        "nome": "Miguel Duarte Neves",
+        "cpf": "123.461.168-66",
+        "dataNascimento": "2019-05-09T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1005",
+        "email": "",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-010020",
+        "alergias": "",
+        "observacoes": "Responsável: Carla Neves (mãe)",
+        "createdAt": "2026-12-14T22:49:58.487Z",
+        "updatedAt": "2026-12-14T22:49:58.487Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15ed",
+        "nome": "Patrícia Gomes",
+        "cpf": "123.463.402-35",
+        "dataNascimento": "1993-04-04T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1007",
+        "email": "",
+        "convenio": "Bem Estar Saúde",
+        "carteirinha": "BES-88120",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.489Z",
+        "updatedAt": "2026-12-14T22:49:58.489Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15eb",
+        "nome": "Roberto Farias",
+        "cpf": "123.462.285-83",
+        "dataNascimento": "1955-09-12T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1006",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "Hipertenso, usa losartana",
+        "createdAt": "2026-12-14T22:49:58.488Z",
+        "updatedAt": "2026-12-14T22:49:58.488Z",
+        "__v": 0,
+        "temConta": false
+      },
+      {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "sexo": "F",
+        "telefone": "(83) 99901-1001",
+        "email": "tiago-mxnv88hc-p1@teste.dev",
+        "convenio": "Plano Saúde Vida",
+        "carteirinha": "PSV-004512",
+        "alergias": "Dipirona",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:50:01.997Z",
+        "updatedAt": "2026-12-14T22:50:01.997Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b20729a4395d33c5bb27b72",
+        "nome": "TIAGO-MXNV88HC-p2",
+        "cpf": "529.982.247-25",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1002",
+        "email": "tiago-mxnv88hc-p2@teste.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:50:02.072Z",
+        "updatedAt": "2026-12-14T22:50:02.072Z",
+        "__v": 0,
+        "temConta": true
+      },
+      {
+        "_id": "6b2072966de2ba1e3b7f15ef",
+        "nome": "Thiago Barbosa",
+        "cpf": "123.464.519-08",
+        "dataNascimento": "2001-12-18T14:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1008",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:49:58.490Z",
+        "updatedAt": "2026-12-14T22:49:58.490Z",
+        "__v": 0,
+        "temConta": false
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/medicos/6b2072994395d33c5bb27b6d/horarios?data=2026-12-14",
+    "http": 200,
+    "resposta": {
+      "data": "2026-12-14",
+      "duracao": 30,
+      "horarios": []
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/medicos/6b2072994395d33c5bb27b6d/horarios?data=2026-12-16",
+    "http": 200,
+    "resposta": {
+      "data": "2026-12-16",
+      "duracao": 30,
+      "horarios": [
+        "2026-12-16T11:00:00.000Z",
+        "2026-12-16T11:30:00.000Z",
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-16T12:30:00.000Z",
+        "2026-12-16T13:00:00.000Z",
+        "2026-12-16T13:30:00.000Z",
+        "2026-12-16T14:00:00.000Z",
+        "2026-12-16T14:30:00.000Z",
+        "2026-12-16T17:00:00.000Z",
+        "2026-12-16T17:30:00.000Z",
+        "2026-12-16T18:00:00.000Z",
+        "2026-12-16T18:30:00.000Z",
+        "2026-12-16T19:00:00.000Z",
+        "2026-12-16T19:30:00.000Z",
+        "2026-12-16T20:00:00.000Z",
+        "2026-12-16T20:30:00.000Z"
+      ]
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "POST",
+    "rota": "/api/consultas",
+    "http": 201,
+    "resposta": {
+      "_id": "6b2072d049e3aa51ff50b211",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "fim": "2026-12-16T11:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "AGENDADA",
+      "motivo": "TIAGO-MXNV88HC-CT-095",
+      "valor": 200,
+      "convenio": "Plano Saúde Vida",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "motivoCancelamento": "",
+      "prontuario": null,
+      "lembreteEnviado": false,
+      "createdAt": "2026-12-14T22:50:56.592Z",
+      "updatedAt": "2026-12-14T22:50:56.592Z",
+      "__v": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas/6b2072d049e3aa51ff50b211",
+    "http": 200,
+    "resposta": {
+      "_id": "6b2072d049e3aa51ff50b211",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "fim": "2026-12-16T11:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "AGENDADA",
+      "motivo": "TIAGO-MXNV88HC-CT-095",
+      "valor": 200,
+      "convenio": "Plano Saúde Vida",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "motivoCancelamento": "",
+      "prontuario": null,
+      "lembreteEnviado": false,
+      "createdAt": "2026-12-14T22:50:56.592Z",
+      "updatedAt": "2026-12-14T22:50:56.592Z",
+      "__v": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas/6b2072d049e3aa51ff50b211",
+    "http": 200,
+    "resposta": {
+      "_id": "6b2072d049e3aa51ff50b211",
+      "paciente": {
+        "_id": "6b2072994395d33c5bb27b70",
+        "nome": "TIAGO-MXNV88HC-p1",
+        "cpf": "111.444.777-35",
+        "dataNascimento": "1990-03-14T15:00:00.000Z",
+        "telefone": "(83) 99901-1001",
+        "convenio": "Plano Saúde Vida",
+        "alergias": "Dipirona"
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "fim": "2026-12-16T11:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "AGENDADA",
+      "motivo": "TIAGO-MXNV88HC-CT-095",
+      "valor": 200,
+      "convenio": "Plano Saúde Vida",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "motivoCancelamento": "",
+      "prontuario": null,
+      "lembreteEnviado": false,
+      "createdAt": "2026-12-14T22:50:56.592Z",
+      "updatedAt": "2026-12-14T22:50:56.592Z",
+      "__v": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:56.717Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-095.png"
+  }
+]

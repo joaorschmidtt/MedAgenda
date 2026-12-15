@@ -1,0 +1,163 @@
+[
+  {
+    "timestamp": "14/12/2026, 21:11:57",
+    "method": "POST",
+    "url": "http://127.0.0.1:8080/api/auth/login",
+    "status": 401,
+    "bodyPreview": "[resposta de autenticação omitida]"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "POST",
+    "url": "http://127.0.0.1:8080/api/auth/login",
+    "status": 200,
+    "bodyPreview": "[resposta de autenticação omitida]"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/notificacoes/contagem",
+    "status": 200,
+    "bodyPreview": "{\"naoLidas\":0}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/notificacoes/contagem",
+    "status": 200,
+    "bodyPreview": "{\"naoLidas\":0}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/dashboard",
+    "status": 200,
+    "bodyPreview": "{\"perfil\":\"ADMIN\",\"naoLidas\":0,\"usuarios\":{\"SECRETARIA\":2,\"MEDICO\":3,\"ADMIN\":1,\"PACIENTE\":4},\"pacientes\":10,\"consultasHoje\":6,\"receitaMes\":7550,\"agendaHoje\":[{\"_id\":\"6b2085c87b486d260c9b613c\",\"paciente\":{\"_id\":\"6b2085c87b486d260c9b6080\",\"nome\":\"Patrícia Gomes\",\"telefone\":\"(83) 99901-1007\"},\"medico\":{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-12-14T11:00:00.000Z\",\"fim\":\"2026-12-14T11:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"Consulta de rotina\",\"valor\":200,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b2085c87b486d260c9b6068\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-15T00:11:52.514Z\",\"updatedAt\":\"2026-12-15T00:11:52.514Z\"},{\"_id\":\"6b2085c87b486d260c9b613d\",\"paciente\":{\"_id\":\"6"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/dashboard",
+    "status": 200,
+    "bodyPreview": ""
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/medicos",
+    "status": 200,
+    "bodyPreview": "[{\"_id\":\"6b2085c87b486d260c9b6064\",\"nome\":\"Dr. Ricardo Alves\",\"crm\":\"CRM/PB 20456\",\"especialidade\":\"Cardiologia\",\"valorConsulta\":350,\"duracaoConsulta\":40,\"agenda\":[{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"17:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"17:00\"}]},{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\",\"valorConsulta\":200,\"duracaoConsulta\":30,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":1,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":2,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":3,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":3,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":4,\"inicio\":\"14:00\",\"fim\":\"18:00\"}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/notificacoes/contagem",
+    "status": 200,
+    "bodyPreview": "{\"naoLidas\":0}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/consultas?inicio=2026-12-01&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-12-01\",\"fim\":\"2026-12-14\"},\"total\":41,\"porStatus\":{\"AGENDADA\":0,\"CONFIRMADA\":0,\"EM_ATENDIMENTO\":0,\"REALIZADA\":26,\"CANCELADA\":8,\"FALTOU\":7},\"taxaFaltas\":0.17073170731707318,\"taxaCancelamento\":0.1951219512195122,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":19,\"realizadas\":13,\"faltas\":3},{\"medico\":\"Dra. Marina Duarte\",\"total\":14,\"realizadas\":8,\"faltas\":4},{\"medico\":\"Dr. Ricardo Alves\",\"total\":8,\"realizadas\":5,\"faltas\":0}],\"consultas\":[{\"_id\":\"6b2085c87b486d260c9b6111\",\"paciente\":{\"_id\":\"6b2085c87b486d260c9b6086\",\"nome\":\"José Antônio Pereira\"},\"medico\":{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-12-01T11:30:00.000Z\",\"fim\":\"2026-12-01T12:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\""
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/medicos",
+    "status": 200,
+    "bodyPreview": "[{\"_id\":\"6b2085c87b486d260c9b6064\",\"nome\":\"Dr. Ricardo Alves\",\"crm\":\"CRM/PB 20456\",\"especialidade\":\"Cardiologia\",\"valorConsulta\":350,\"duracaoConsulta\":40,\"agenda\":[{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"17:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"17:00\"}]},{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\",\"valorConsulta\":200,\"duracaoConsulta\":30,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":1,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":2,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":3,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":3,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":4,\"inicio\":\"14:00\",\"fim\":\"18:00\"}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/notificacoes/contagem",
+    "status": 200,
+    "bodyPreview": "{\"naoLidas\":0}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:58",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/consultas?inicio=2026-12-01&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-12-01\",\"fim\":\"2026-12-14\"},\"total\":41,\"porStatus\":{\"AGENDADA\":0,\"CONFIRMADA\":0,\"EM_ATENDIMENTO\":0,\"REALIZADA\":26,\"CANCELADA\":8,\"FALTOU\":7},\"taxaFaltas\":0.17073170731707318,\"taxaCancelamento\":0.1951219512195122,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":19,\"realizadas\":13,\"faltas\":3},{\"medico\":\"Dra. Marina Duarte\",\"total\":14,\"realizadas\":8,\"faltas\":4},{\"medico\":\"Dr. Ricardo Alves\",\"total\":8,\"realizadas\":5,\"faltas\":0}],\"consultas\":[{\"_id\":\"6b2085c87b486d260c9b6111\",\"paciente\":{\"_id\":\"6b2085c87b486d260c9b6086\",\"nome\":\"José Antônio Pereira\"},\"medico\":{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-12-01T11:30:00.000Z\",\"fim\":\"2026-12-01T12:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\""
+  },
+  {
+    "timestamp": "14/12/2026, 21:11:59",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-11-14\",\"fim\":\"2026-12-14\"},\"total\":84,\"porStatus\":{\"AGENDADA\":0,\"CONFIRMADA\":0,\"EM_ATENDIMENTO\":0,\"REALIZADA\":54,\"CANCELADA\":15,\"FALTOU\":15},\"taxaFaltas\":0.17857142857142858,\"taxaCancelamento\":0.17857142857142858,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":40,\"realizadas\":25,\"faltas\":8},{\"medico\":\"Dra. Marina Duarte\",\"total\":26,\"realizadas\":18,\"faltas\":5},{\"medico\":\"Dr. Ricardo Alves\",\"total\":18,\"realizadas\":11,\"faltas\":2}],\"consultas\":[{\"_id\":\"6b2085c87b486d260c9b60e8\",\"paciente\":{\"_id\":\"6b2085c87b486d260c9b6078\",\"nome\":\"Luíza Martins Costa\"},\"medico\":{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-11-16T14:30:00.000Z\",\"fim\":\"2026-11-16T15:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\""
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:00",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14&medicoId=6b2085c87b486d260c9b6064",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-11-14\",\"fim\":\"2026-12-14\"},\"total\":18,\"porStatus\":{\"AGENDADA\":0,\"CONFIRMADA\":0,\"EM_ATENDIMENTO\":0,\"REALIZADA\":11,\"CANCELADA\":5,\"FALTOU\":2},\"taxaFaltas\":0.1111111111111111,\"taxaCancelamento\":0.2777777777777778,\"porMedico\":[{\"medico\":\"Dr. Ricardo Alves\",\"total\":18,\"realizadas\":11,\"faltas\":2}],\"consultas\":[{\"_id\":\"6b2085c87b486d260c9b60ec\",\"paciente\":{\"_id\":\"6b2085c87b486d260c9b6070\",\"nome\":\"Carlos Eduardo Lima\"},\"medico\":{\"_id\":\"6b2085c87b486d260c9b6064\",\"nome\":\"Dr. Ricardo Alves\",\"especialidade\":\"Cardiologia\"},\"inicio\":\"2026-11-17T11:40:00.000Z\",\"fim\":\"2026-11-17T12:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":350,\"convenio\":\"Particular\",\"criadaPor\":\"6b2085c87b486d260c9b6068\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\""
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:00",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-11-14\",\"fim\":\"2026-12-14\"},\"total\":84,\"porStatus\":{\"AGENDADA\":0,\"CONFIRMADA\":0,\"EM_ATENDIMENTO\":0,\"REALIZADA\":54,\"CANCELADA\":15,\"FALTOU\":15},\"taxaFaltas\":0.17857142857142858,\"taxaCancelamento\":0.17857142857142858,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":40,\"realizadas\":25,\"faltas\":8},{\"medico\":\"Dra. Marina Duarte\",\"total\":26,\"realizadas\":18,\"faltas\":5},{\"medico\":\"Dr. Ricardo Alves\",\"total\":18,\"realizadas\":11,\"faltas\":2}],\"consultas\":[{\"_id\":\"6b2085c87b486d260c9b60e8\",\"paciente\":{\"_id\":\"6b2085c87b486d260c9b6078\",\"nome\":\"Luíza Martins Costa\"},\"medico\":{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-11-16T14:30:00.000Z\",\"fim\":\"2026-11-16T15:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\""
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:01",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/financeiro?inicio=2026-11-14&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-11-14\",\"fim\":\"2026-12-14\"},\"receita\":17250,\"atendimentos\":69,\"ticketMedio\":250,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"atendimentos\":32,\"receita\":6400},{\"medico\":\"Dr. Ricardo Alves\",\"atendimentos\":16,\"receita\":5600},{\"medico\":\"Dra. Marina Duarte\",\"atendimentos\":21,\"receita\":5250}],\"porConvenio\":[{\"convenio\":\"Particular\",\"atendimentos\":27,\"receita\":6750},{\"convenio\":\"Plano Saúde Vida\",\"atendimentos\":23,\"receita\":5600},{\"convenio\":\"Bem Estar Saúde\",\"atendimentos\":19,\"receita\":4900}]}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:02",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/financeiro?inicio=2024-01-01&fim=2024-01-05",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2024-01-01\",\"fim\":\"2024-01-05\"},\"receita\":0,\"atendimentos\":0,\"ticketMedio\":0,\"porMedico\":[],\"porConvenio\":[]}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:03",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/financeiro?inicio=2026-12-20&fim=2026-12-10",
+    "status": 400,
+    "bodyPreview": "{\"erro\":\"A data final deve ser igual ou posterior à inicial\"}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:03",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/financeiro?inicio=2025-01-01&fim=2026-01-02",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2025-01-01\",\"fim\":\"2026-01-02\"},\"receita\":0,\"atendimentos\":0,\"ticketMedio\":0,\"porMedico\":[],\"porConvenio\":[]}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:04",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/financeiro?inicio=2026-11-14&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-11-14\",\"fim\":\"2026-12-14\"},\"receita\":17250,\"atendimentos\":69,\"ticketMedio\":250,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"atendimentos\":32,\"receita\":6400},{\"medico\":\"Dr. Ricardo Alves\",\"atendimentos\":16,\"receita\":5600},{\"medico\":\"Dra. Marina Duarte\",\"atendimentos\":21,\"receita\":5250}],\"porConvenio\":[{\"convenio\":\"Particular\",\"atendimentos\":27,\"receita\":6750},{\"convenio\":\"Plano Saúde Vida\",\"atendimentos\":23,\"receita\":5600},{\"convenio\":\"Bem Estar Saúde\",\"atendimentos\":19,\"receita\":4900}]}"
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:04",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/financeiro.pdf?inicio=2026-11-14&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "[content-type: application/pdf]"
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:04",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/consultas?inicio=2026-11-14&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "{\"periodo\":{\"inicio\":\"2026-11-14\",\"fim\":\"2026-12-14\"},\"total\":84,\"porStatus\":{\"AGENDADA\":0,\"CONFIRMADA\":0,\"EM_ATENDIMENTO\":0,\"REALIZADA\":54,\"CANCELADA\":15,\"FALTOU\":15},\"taxaFaltas\":0.17857142857142858,\"taxaCancelamento\":0.17857142857142858,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":40,\"realizadas\":25,\"faltas\":8},{\"medico\":\"Dra. Marina Duarte\",\"total\":26,\"realizadas\":18,\"faltas\":5},{\"medico\":\"Dr. Ricardo Alves\",\"total\":18,\"realizadas\":11,\"faltas\":2}],\"consultas\":[{\"_id\":\"6b2085c87b486d260c9b60e8\",\"paciente\":{\"_id\":\"6b2085c87b486d260c9b6078\",\"nome\":\"Luíza Martins Costa\"},\"medico\":{\"_id\":\"6b2085c87b486d260c9b6062\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-11-16T14:30:00.000Z\",\"fim\":\"2026-11-16T15:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\""
+  },
+  {
+    "timestamp": "14/12/2026, 21:12:05",
+    "method": "GET",
+    "url": "http://127.0.0.1:8080/api/relatorios/consultas.pdf?inicio=2026-11-14&fim=2026-12-14",
+    "status": 200,
+    "bodyPreview": "[content-type: application/pdf]"
+  }
+]

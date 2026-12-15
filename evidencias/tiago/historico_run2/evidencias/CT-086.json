@@ -1,0 +1,167 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/perfil",
+    "http": 200,
+    "resposta": {
+      "_id": "6b20729a4395d33c5bb27b71",
+      "nome": "TIAGO-MXNV88HC-p2",
+      "email": "tiago-mxnv88hc-p2@teste.dev",
+      "perfil": "PACIENTE",
+      "telefone": "(83) 99901-1002",
+      "ativo": true,
+      "crm": "",
+      "especialidade": "",
+      "valorConsulta": 0,
+      "duracaoConsulta": 30,
+      "paciente": {
+        "_id": "6b20729a4395d33c5bb27b72",
+        "nome": "TIAGO-MXNV88HC-p2",
+        "cpf": "529.982.247-25",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1002",
+        "email": "tiago-mxnv88hc-p2@teste.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:50:02.072Z",
+        "updatedAt": "2026-12-14T22:50:02.072Z",
+        "__v": 0
+      },
+      "agenda": [],
+      "createdAt": "2026-12-14T22:50:02.071Z",
+      "updatedAt": "2026-12-14T22:50:02.071Z"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/perfil",
+    "http": 200,
+    "resposta": {
+      "_id": "6b20729a4395d33c5bb27b71",
+      "nome": "TIAGO-MXNV88HC-p2",
+      "email": "tiago-mxnv88hc-p2@teste.dev",
+      "perfil": "PACIENTE",
+      "telefone": "(83) 99901-1002",
+      "ativo": true,
+      "crm": "",
+      "especialidade": "",
+      "valorConsulta": 0,
+      "duracaoConsulta": 30,
+      "paciente": {
+        "_id": "6b20729a4395d33c5bb27b72",
+        "nome": "TIAGO-MXNV88HC-p2",
+        "cpf": "529.982.247-25",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1002",
+        "email": "tiago-mxnv88hc-p2@teste.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:50:02.072Z",
+        "updatedAt": "2026-12-14T22:50:02.072Z",
+        "__v": 0
+      },
+      "agenda": [],
+      "createdAt": "2026-12-14T22:50:02.071Z",
+      "updatedAt": "2026-12-14T22:50:02.071Z"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "PUT",
+    "rota": "/api/perfil",
+    "http": 200,
+    "resposta": {
+      "_id": "6b20729a4395d33c5bb27b71",
+      "nome": "TIAGO-MXNV88HC-Perfil alterado",
+      "email": "tiago-mxnv88hc-p2@teste.dev",
+      "perfil": "PACIENTE",
+      "telefone": "(83) 99999-1234",
+      "ativo": true,
+      "crm": "",
+      "especialidade": "",
+      "valorConsulta": 0,
+      "duracaoConsulta": 30,
+      "paciente": "6b20729a4395d33c5bb27b72",
+      "agenda": [],
+      "createdAt": "2026-12-14T22:50:02.071Z",
+      "updatedAt": "2026-12-14T22:50:43.505Z"
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:43.589Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-086.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:43.594Z",
+    "kind": "API",
+    "role": "p2",
+    "method": "GET",
+    "route": "/perfil",
+    "status": 200,
+    "resposta": {
+      "_id": "6b20729a4395d33c5bb27b71",
+      "nome": "TIAGO-MXNV88HC-Perfil alterado",
+      "email": "tiago-mxnv88hc-p2@teste.dev",
+      "perfil": "PACIENTE",
+      "telefone": "(83) 99999-1234",
+      "ativo": true,
+      "crm": "",
+      "especialidade": "",
+      "valorConsulta": 0,
+      "duracaoConsulta": 30,
+      "paciente": {
+        "_id": "6b20729a4395d33c5bb27b72",
+        "nome": "TIAGO-MXNV88HC-p2",
+        "cpf": "529.982.247-25",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "sexo": "M",
+        "telefone": "(83) 99901-1002",
+        "email": "tiago-mxnv88hc-p2@teste.dev",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-14T22:50:02.072Z",
+        "updatedAt": "2026-12-14T22:50:02.072Z",
+        "__v": 0
+      },
+      "agenda": [],
+      "createdAt": "2026-12-14T22:50:02.071Z",
+      "updatedAt": "2026-12-14T22:50:43.505Z"
+    }
+  }
+]

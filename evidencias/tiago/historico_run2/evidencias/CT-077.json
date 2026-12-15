@@ -1,0 +1,248 @@
+[
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:41.907Z",
+    "kind": "API",
+    "role": "sec",
+    "method": "GET",
+    "route": "/medicos/6b2072994395d33c5bb27b6d/horarios?data=2026-12-16",
+    "status": 200,
+    "resposta": {
+      "data": "2026-12-16",
+      "duracao": 30,
+      "horarios": [
+        "2026-12-16T11:00:00.000Z",
+        "2026-12-16T11:30:00.000Z",
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-16T12:30:00.000Z",
+        "2026-12-16T13:00:00.000Z",
+        "2026-12-16T13:30:00.000Z",
+        "2026-12-16T14:00:00.000Z",
+        "2026-12-16T14:30:00.000Z",
+        "2026-12-16T17:00:00.000Z",
+        "2026-12-16T17:30:00.000Z",
+        "2026-12-16T18:00:00.000Z",
+        "2026-12-16T18:30:00.000Z",
+        "2026-12-16T19:00:00.000Z",
+        "2026-12-16T19:30:00.000Z",
+        "2026-12-16T20:00:00.000Z",
+        "2026-12-16T20:30:00.000Z"
+      ]
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:41.927Z",
+    "kind": "API",
+    "role": "sec",
+    "method": "POST",
+    "route": "/consultas",
+    "entrada": {
+      "pacienteId": "6b20729a4395d33c5bb27b72",
+      "medicoId": "6b2072994395d33c5bb27b6d",
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "motivo": "TIAGO-MXNV88HC-CT-077"
+    },
+    "status": 201,
+    "resposta": {
+      "_id": "6b2072c149e3aa51ff50b0f3",
+      "paciente": {
+        "_id": "6b20729a4395d33c5bb27b72",
+        "nome": "TIAGO-MXNV88HC-p2",
+        "cpf": "529.982.247-25",
+        "dataNascimento": "1978-11-02T15:00:00.000Z",
+        "telefone": "(83) 99901-1002",
+        "convenio": "Particular",
+        "alergias": ""
+      },
+      "medico": {
+        "_id": "6b2072994395d33c5bb27b6d",
+        "nome": "TIAGO-MXNV88HC-m1",
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral"
+      },
+      "inicio": "2026-12-16T11:00:00.000Z",
+      "fim": "2026-12-16T11:30:00.000Z",
+      "tipo": "PRIMEIRA",
+      "status": "AGENDADA",
+      "motivo": "TIAGO-MXNV88HC-CT-077",
+      "valor": 200,
+      "convenio": "Particular",
+      "criadaPor": "6b2072966de2ba1e3b7f15d5",
+      "motivoCancelamento": "",
+      "prontuario": null,
+      "lembreteEnviado": false,
+      "createdAt": "2026-12-14T22:50:41.918Z",
+      "updatedAt": "2026-12-14T22:50:41.918Z",
+      "__v": 0
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 1
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas?&ordem=desc",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072c149e3aa51ff50b0f3",
+        "paciente": {
+          "_id": "6b20729a4395d33c5bb27b72",
+          "nome": "TIAGO-MXNV88HC-p2",
+          "cpf": "529.982.247-25",
+          "dataNascimento": "1978-11-02T15:00:00.000Z",
+          "telefone": "(83) 99901-1002",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b2072994395d33c5bb27b6d",
+          "nome": "TIAGO-MXNV88HC-m1",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-16T11:00:00.000Z",
+        "fim": "2026-12-16T11:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "TIAGO-MXNV88HC-CT-077",
+        "valor": 200,
+        "convenio": "Particular",
+        "criadaPor": "6b2072966de2ba1e3b7f15d5",
+        "motivoCancelamento": "",
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-14T22:50:41.918Z",
+        "updatedAt": "2026-12-14T22:50:41.918Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/notificacoes/contagem",
+    "http": 200,
+    "resposta": {
+      "naoLidas": 1
+    }
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "kind": "UI resposta",
+    "method": "GET",
+    "rota": "/api/consultas?&ordem=desc",
+    "http": 200,
+    "resposta": [
+      {
+        "_id": "6b2072c149e3aa51ff50b0f3",
+        "paciente": {
+          "_id": "6b20729a4395d33c5bb27b72",
+          "nome": "TIAGO-MXNV88HC-p2",
+          "cpf": "529.982.247-25",
+          "dataNascimento": "1978-11-02T15:00:00.000Z",
+          "telefone": "(83) 99901-1002",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b2072994395d33c5bb27b6d",
+          "nome": "TIAGO-MXNV88HC-m1",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-16T11:00:00.000Z",
+        "fim": "2026-12-16T11:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "TIAGO-MXNV88HC-CT-077",
+        "valor": 200,
+        "convenio": "Particular",
+        "criadaPor": "6b2072966de2ba1e3b7f15d5",
+        "motivoCancelamento": "",
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-14T22:50:41.918Z",
+        "updatedAt": "2026-12-14T22:50:41.918Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:42.668Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-077.png"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:42.673Z",
+    "kind": "API",
+    "role": "p2",
+    "method": "GET",
+    "route": "/notificacoes",
+    "status": 200,
+    "resposta": [
+      {
+        "_id": "6b2072c149e3aa51ff50b0f9",
+        "usuario": "6b20729a4395d33c5bb27b71",
+        "tipo": "CONSULTA",
+        "titulo": "Consulta agendada",
+        "mensagem": "Sua consulta com TIAGO-MXNV88HC-m1 foi agendada para 16/12/2026, 08:00.",
+        "lida": false,
+        "consulta": "6b2072c149e3aa51ff50b0f3",
+        "createdAt": "2026-12-14T22:50:41.922Z",
+        "updatedAt": "2026-12-14T22:50:41.922Z",
+        "__v": 0
+      }
+    ]
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:42.693Z",
+    "kind": "API",
+    "role": "p2",
+    "method": "GET",
+    "route": "/consultas/6b2072c149e3aa51ff50b0f3/comprovante.pdf",
+    "status": 200,
+    "resposta": "Arquivo 2194 bytes"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:42.702Z",
+    "kind": "pdf",
+    "arquivo": "evidencias/CT-077.pdf",
+    "texto": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nComprovante de agendamento\nPaciente: TIAGO-MXNV88HC-p2\nCPF: 529.982.247-25\nData da consulta: 16/12/2026, 08:00\nMédico: TIAGO-MXNV88HC-m1 (Clínica Geral)\nTipo: Primeira consulta\nSituação: AGENDADA\nConvênio: Particular\nValor: R$ 200,00\nDocumento emitido eletronicamente em 14/12/2026, 19:50 · Código 6b2072c149e3aa51ff50b0f3"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:42.702Z",
+    "kind": "comparacao",
+    "esperado": "16/12/2026 08:00",
+    "linha": "16/12/2026 11:00\tTIAGO-MXNV88HC-m1\nClínica Geral\n\tPrimeira\tParticular\tR$ 200,00\tAgendada\t\nAbrir",
+    "notificacao": "Sua consulta com TIAGO-MXNV88HC-m1 foi agendada para 16/12/2026, 08:00.",
+    "pdf": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nComprovante de agendamento\nPaciente: TIAGO-MXNV88HC-p2\nCPF: 529.982.247-25\nData da consulta: 16/12/2026, 08:00\nMédico: TIAGO-MXNV88HC-m1 (Clínica Geral)\nTipo: Primeira consulta\nSituação: AGENDADA\nConvênio: Particular\nValor: R$ 200,00\nDocumento emitido eletronicamente em 14/12/2026, 19:50 · Código 6b2072c149e3aa51ff50b0f3"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:42.702Z",
+    "kind": "erro",
+    "tipo": "AssertionError",
+    "mensagem": "Data/hora 16/12/2026 08:00 não corresponde em todas as fontes"
+  },
+  {
+    "hora": "14/12/2026 19:50",
+    "iso": "2026-12-14T22:50:42.750Z",
+    "kind": "captura",
+    "arquivo": "evidencias/CT-077-fim-1.png"
+  }
+]
